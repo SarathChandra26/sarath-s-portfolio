@@ -218,6 +218,20 @@
   .cb-fe{background:rgba(16,185,129,.12);color:#10b981;border:1px solid rgba(16,185,129,.25);}
   .cb-sy{background:rgba(168,85,247,.12);color:#c084fc;border:1px solid rgba(168,85,247,.25);}
   .cb-da{background:rgba(245,158,11,.12);color:#fbbf24;border:1px solid rgba(245,158,11,.25);}
+  .cb-rag{background:rgba(56,189,248,.13);color:#38bdf8;border:1px solid rgba(56,189,248,.28);}
+  .cb-mo{background:rgba(52,211,153,.13);color:#34d399;border:1px solid rgba(52,211,153,.28);}
+  .pgrp{margin-bottom:52px;}
+  .pgrp.hid{display:none;}
+  .pgrph{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:14px 20px;margin-bottom:22px;border-radius:14px;background:var(--bgc);border:1px solid var(--bdr);border-left:3px solid var(--ppl);}
+  .pgrph-l{display:flex;align-items:center;gap:14px;}
+  .pgrpi{width:38px;height:38px;border-radius:10px;background:linear-gradient(135deg,rgba(124,58,237,.22),rgba(245,158,11,.14));border:1px solid var(--bdr);display:flex;align-items:center;justify-content:center;color:var(--gol);font-size:.92rem;flex-shrink:0;}
+  .pgrpt{font-family:'Syne',sans-serif;font-size:.98rem;font-weight:700;color:var(--txt);letter-spacing:.4px;}
+  .pgrps{font-family:'DM Mono',monospace;font-size:.66rem;color:var(--txt3);margin-top:2px;}
+  .pgrpc{font-family:'DM Mono',monospace;font-size:.68rem;color:var(--go);padding:5px 13px;border-radius:50px;background:rgba(245,158,11,.08);border:1px solid var(--bdrg);letter-spacing:1px;}
+  [data-theme="dark"] .tlo-inv img{filter:invert(1) brightness(.92);}
+  [data-theme="light"] .tlo-inv img{filter:brightness(.15);}
+  .pthumb-mob{background:radial-gradient(circle at center,#12102a 0%,#060612 100%);display:flex;align-items:center;justify-content:center;}
+  .pthumb-mob img{width:100%;height:160px;object-fit:contain!important;}
   .pls{display:flex;gap:8px;flex-shrink:0;}
   .pla{width:34px;height:34px;display:flex;align-items:center;justify-content:center;border:1px solid var(--bdr);border-radius:8px;color:var(--txt3);text-decoration:none;font-size:.82rem;transition:var(--tr);cursor:none;position:relative;z-index:1;}
   .pla:hover{border-color:var(--go);color:var(--go);background:rgba(245,158,11,.08);}
@@ -397,14 +411,15 @@
     </h1>
     <div class="hrolew"><span class="hrolet" id="roleT"></span><span class="hrolec"></span></div>
     <div class="spec-row">
+      <span class="spec sp-cy"><i class="fas fa-brain" style="margin-right:5px;font-size:.6rem;"></i>AI / LLM &amp; RAG</span>
+      <span class="spec sp-go"><i class="fas fa-eye" style="margin-right:5px;font-size:.6rem;"></i>CV &amp; Deep Learning</span>
       <span class="spec sp-pp"><i class="fas fa-layer-group" style="margin-right:5px;font-size:.6rem;"></i>Full-Stack</span>
-      <span class="spec sp-cy"><i class="fas fa-brain" style="margin-right:5px;font-size:.6rem;"></i>AI / ML</span>
-      <span class="spec sp-go"><i class="fas fa-eye" style="margin-right:5px;font-size:.6rem;"></i>OpenCV</span>
-      <span class="spec sp-ro"><i class="fas fa-robot" style="margin-right:5px;font-size:.6rem;"></i>Automation</span>
-      <span class="spec sp-gr"><i class="fas fa-server" style="margin-right:5px;font-size:.6rem;"></i>Backend</span>
+      <span class="spec sp-gr"><i class="fas fa-server" style="margin-right:5px;font-size:.6rem;"></i>Backend (.NET / FastAPI)</span>
+      <span class="spec sp-cy"><i class="fab fa-android" style="margin-right:5px;font-size:.6rem;"></i>Android Kotlin</span>
       <span class="spec sp-go"><i class="fas fa-chart-bar" style="margin-right:5px;font-size:.6rem;"></i>Data Analytics</span>
+      <span class="spec sp-ro"><i class="fas fa-robot" style="margin-right:5px;font-size:.6rem;"></i>n8n AI Agents</span>
     </div>
-    <p class="hbio">CSE undergraduate at <strong>SRMAP</strong> shipping real systems — from scalable <strong>FastAPI backends</strong> and <strong>OpenCV vision apps</strong> to <strong>n8n AI automation agents</strong>, <strong>Power BI dashboards</strong> and <strong>React 3D portfolios</strong>. Oracle, Red Hat, IBM, Microsoft &amp; EA Certified. 23+ real GitHub projects.</p>
+    <p class="hbio">CSE undergraduate at <strong>SRMAP</strong> shipping end-to-end systems — from <strong>local RAG / LLM engines</strong>, <strong>PyTorch LSTM &amp; OpenCV vision apps</strong>, and <strong>ASP.NET Core 8 / FastAPI backends</strong> to <strong>native Kotlin Android voice AI</strong>, <strong>n8n automation</strong>, and <strong>BI analytics platforms</strong>. Oracle, Red Hat, IBM, Microsoft, EA &amp; Deloitte Certified. <strong>36+ projects across 39 GitHub repos</strong>.</p>
     <div class="hbtns">
       <a href="#projects" class="btnp"><i class="fas fa-code"></i>GitHub Projects</a>
       <a href="#resume" class="btng"><i class="fas fa-download"></i>Resume</a>
@@ -428,11 +443,11 @@
       <div><div class="fbl">University</div><div class="fbv">SRMAP, Amaravati</div></div>
     </div>
     <div class="fbadge fb-b">
-      <div class="fbn">23+</div><div class="fbt">Live Repos</div>
+      <div class="fbn">39</div><div class="fbt">Public Repos</div>
     </div>
     <div class="fbadge fb-c">
       <div class="fbi" style="background:linear-gradient(135deg,#ea580c,#f59e0b);"><i class="fab fa-python"></i></div>
-      <div><div class="fbl">Primary Stack</div><div class="fbv">Python · FastAPI</div></div>
+      <div><div class="fbl">Core Stack</div><div class="fbv">Python · AI · Full-Stack</div></div>
     </div>
   </div>
 </div></div></section>
@@ -448,12 +463,12 @@
   <div class="rv"><div class="lbl">Who I Am</div><h2 class="sh">Builder Across <span>Disciplines</span></h2><div class="dv"></div></div>
   <div class="ag">
     <div class="rl">
-      <p class="ap">I'm <strong>Sarath Chandra Ummadishetty</strong>, a full-stack CSE developer at <strong>SRM Institute of Science &amp; Technology, Amaravati</strong>. I build across the entire stack — from async Python backends to OpenCV vision pipelines, n8n automation agents, Power BI dashboards, React frontends, and Docker DevOps setups.</p>
-      <p class="ap">My GitHub has <strong>23 public repositories</strong> spanning backend APIs, computer vision, AI automation, data analytics platforms, systems programming in C++, and 3D web development. Every project is real, shipped, and open source.</p>
-      <p class="ap">Off-code, I lead PR &amp; Marketing at the <strong>Microsoft Student Committee</strong>, organizing 32-hour national hackathons. Elected <strong>Student Representative</strong> on the Study Board. Certified by <strong>Oracle, Red Hat, IBM, Microsoft &amp; EA</strong>. Learning Japanese 🇯🇵.</p>
+      <p class="ap">I'm <strong>Sarath Chandra Ummadishetty</strong>, a full-stack &amp; AI-focused CSE developer at <strong>SRM Institute of Science &amp; Technology, Amaravati</strong>. I build across the entire stack — from hybrid RAG/LLM engines, PyTorch LSTM &amp; OpenCV vision systems, and ASP.NET Core 8 / FastAPI / Node.js backends to native Kotlin Android voice AI, BI analytics pipelines, and 3D WebGL experiences.</p>
+      <p class="ap">My GitHub holds <strong>39 public repositories (36 shipped projects)</strong> spanning AI/LLM &amp; RAG systems, Computer Vision &amp; Deep Learning, Full-Stack &amp; Backend APIs, Android Mobile AI, Data Analytics &amp; ML, n8n Automation, 3D Web, and C++ systems.</p>
+      <p class="ap">Off-code, I lead PR &amp; Marketing at the <strong>Microsoft Student Committee</strong>, organizing 32-hour national hackathons. Elected <strong>Student Representative</strong> on the Study Board. Certified by <strong>Oracle, Red Hat, IBM, Microsoft, EA &amp; Deloitte</strong>. Learning Japanese 🇯🇵.</p>
       <div class="asg">
         <div class="ast rv"><div class="asn">7.9</div><div class="asl">CGPA / 10</div></div>
-        <div class="ast rv"><div class="asn">23+</div><div class="asl">GitHub Repos</div></div>
+        <div class="ast rv"><div class="asn">39</div><div class="asl">GitHub Repos</div></div>
         <div class="ast rv"><div class="asn">8</div><div class="asl">Certifications</div></div>
         <div class="ast rv"><div class="asn">3</div><div class="asl">Languages Spoken</div></div>
       </div>
@@ -475,14 +490,15 @@
 <section id="skills" class="sp" style="padding-top:0"><div class="container px-4">
   <div class="rv"><div class="lbl">Technical Arsenal</div><h2 class="sh">Skills &amp; <span>Technologies</span></h2><div class="dv"></div></div>
   <div class="skc">
-    <div class="sk rv"><div class="skh"><div class="ski"><i class="fas fa-code"></i></div><div class="skn">Programming Languages</div></div><div class="tw"><span class="tag tg">Python ★ Primary</span><span class="tag tp">C++</span><span class="tag tp">C</span><span class="tag tp">Java</span><span class="tag tc2">SQL</span></div></div>
-    <div class="sk rv"><div class="skh"><div class="ski"><i class="fas fa-server"></i></div><div class="skn">Backend &amp; APIs</div></div><div class="tw"><span class="tag tg">FastAPI</span><span class="tag tp">Async SQLAlchemy</span><span class="tag tp">REST API</span><span class="tag tp">JWT/OAuth2</span><span class="tag tc2">WebSockets</span><span class="tag tp">ARQ</span></div></div>
-    <div class="sk rv"><div class="skh"><div class="ski"><i class="fas fa-chart-bar"></i></div><div class="skn">Data Analytics &amp; BI</div></div><div class="tw"><span class="tag tg">Power BI ★</span><span class="tag tp">Pandas</span><span class="tag tp">NumPy</span><span class="tag tc2">Statistical Analysis</span><span class="tag tp">ETL Pipelines</span><span class="tag tp">KPI Dashboards</span></div></div>
-    <div class="sk rv"><div class="skh"><div class="ski"><i class="fas fa-eye"></i></div><div class="skn">Computer Vision &amp; AI</div></div><div class="tw"><span class="tag tg">OpenCV ★</span><span class="tag tp">TensorFlow</span><span class="tag tp">MediaPipe</span><span class="tag tc2">Scikit-learn</span><span class="tag tp">CNN</span></div></div>
-    <div class="sk rv"><div class="skh"><div class="ski"><i class="fas fa-robot"></i></div><div class="skn">AI Agents &amp; Automation</div></div><div class="tw"><span class="tag tg">n8n ★</span><span class="tag tp">Google APIs</span><span class="tag tp">OneDrive</span><span class="tag tc2">Slack API</span><span class="tag tp">IMAP/Gmail</span></div></div>
-    <div class="sk rv"><div class="skh"><div class="ski"><i class="fas fa-database"></i></div><div class="skn">Databases &amp; Engineering</div></div><div class="tw"><span class="tag tg">PostgreSQL</span><span class="tag tp">Redis</span><span class="tag tp">SQLite</span><span class="tag tc2">Data Warehousing</span><span class="tag tp">JSONB/GIN</span></div></div>
-    <div class="sk rv"><div class="skh"><div class="ski"><i class="fab fa-docker"></i></div><div class="skn">DevOps &amp; Deployment</div></div><div class="tw"><span class="tag tg">Docker</span><span class="tag tp">Prometheus</span><span class="tag tp">Firebase</span><span class="tag tc2">Vercel</span><span class="tag tp">CI/CD</span><span class="tag tp">Linux/Unix</span></div></div>
-    <div class="sk rv"><div class="skh"><div class="ski"><i class="fas fa-layer-group"></i></div><div class="skn">Full-Stack &amp; Frontend</div></div><div class="tw"><span class="tag tp">React</span><span class="tag tp">Three.js</span><span class="tag tp">Vite</span><span class="tag tp">Streamlit</span><span class="tag tc2">HTML5/CSS3</span><span class="tag tc2">Bootstrap 5</span></div></div>
+    <div class="sk rv"><div class="skh"><div class="ski"><i class="fas fa-code"></i></div><div class="skn">Programming Languages</div></div><div class="tw"><span class="tag tg">Python ★ Primary</span><span class="tag tp">TypeScript</span><span class="tag tp">JavaScript</span><span class="tag tc2">C# (.NET 8)</span><span class="tag tp">Kotlin</span><span class="tag tp">C++ / C</span><span class="tag tp">Java</span><span class="tag tc2">SQL</span></div></div>
+    <div class="sk rv"><div class="skh"><div class="ski"><i class="fas fa-brain"></i></div><div class="skn">AI, LLMs &amp; RAG Systems</div></div><div class="tw"><span class="tag tg">PyTorch (LSTM) ★</span><span class="tag tc2">ChromaDB</span><span class="tag tp">SentenceTransformers</span><span class="tag tp">Ollama (Llama 3.2/3.3)</span><span class="tag tc2">Groq LPU</span><span class="tag tp">Hybrid Search (BM25 + RRF)</span><span class="tag tp">ElevenLabs / OpenRouter</span></div></div>
+    <div class="sk rv"><div class="skh"><div class="ski"><i class="fas fa-eye"></i></div><div class="skn">Computer Vision &amp; Deep Learning</div></div><div class="tw"><span class="tag tg">OpenCV ★</span><span class="tag tp">TensorFlow / Keras</span><span class="tag tp">MobileNetV2</span><span class="tag tp">EfficientNetV2</span><span class="tag tc2">Grad-CAM (XAI)</span><span class="tag tp">MediaPipe</span><span class="tag tp">cvzone</span><span class="tag tc2">WebGL / GLSL Shaders</span></div></div>
+    <div class="sk rv"><div class="skh"><div class="ski"><i class="fas fa-server"></i></div><div class="skn">Backend &amp; API Engineering</div></div><div class="tw"><span class="tag tg">FastAPI ★</span><span class="tag tc2">ASP.NET Core 8</span><span class="tag tp">Entity Framework Core</span><span class="tag tp">Flask</span><span class="tag tp">Node.js / Express</span><span class="tag tc2">Socket.IO</span><span class="tag tp">Async SQLAlchemy</span><span class="tag tp">JWT / Identity</span><span class="tag tp">ARQ / Swagger</span></div></div>
+    <div class="sk rv"><div class="skh"><div class="ski"><i class="fas fa-chart-bar"></i></div><div class="skn">Data Analytics &amp; ML</div></div><div class="tw"><span class="tag tg">Power BI ★</span><span class="tag tp">Pandas / NumPy</span><span class="tag tp">Scikit-learn</span><span class="tag tc2">Plotly / Seaborn</span><span class="tag tp">RFM / CLV / Churn</span><span class="tag tp">ETL Pipelines</span><span class="tag tc2">Excel / PDF Reporting</span></div></div>
+    <div class="sk rv"><div class="skh"><div class="ski"><i class="fas fa-robot"></i></div><div class="skn">AI Agents &amp; Automation</div></div><div class="tw"><span class="tag tg">n8n Workflows ★</span><span class="tag tp">OpenAI GPT-4o</span><span class="tag tc2">WhatsApp Cloud API</span><span class="tag tp">Supabase Vector Store</span><span class="tag tp">Telegram Bot / Hunter.io</span><span class="tag tp">Google Workspace / Slack</span><span class="tag tc2">Python Automation</span></div></div>
+    <div class="sk rv"><div class="skh"><div class="ski"><i class="fas fa-database"></i></div><div class="skn">Databases &amp; Storage</div></div><div class="tw"><span class="tag tg">PostgreSQL 16</span><span class="tag tc2">SQL Server</span><span class="tag tp">MongoDB / Mongoose</span><span class="tag tp">Redis 7</span><span class="tag tc2">SQLite FTS5</span><span class="tag tp">JSONB / GIN / Partitioning</span><span class="tag tp">LINQ / Alembic</span></div></div>
+    <div class="sk rv"><div class="skh"><div class="ski"><i class="fas fa-layer-group"></i></div><div class="skn">Frontend, 3D &amp; Android</div></div><div class="tw"><span class="tag tg">React 19 / Vite</span><span class="tag tc2">Three.js / R3F</span><span class="tag tp">Rapier3D WASM</span><span class="tag tp">Jetpack Compose M3</span><span class="tag tc2">Android Accessibility RPA</span><span class="tag tp">Tailwind CSS v4 / GSAP</span><span class="tag tp">Streamlit / Bootstrap 5</span><span class="tag tp">Electron / HTML5 Canvas</span></div></div>
+    <div class="sk rv"><div class="skh"><div class="ski"><i class="fab fa-docker"></i></div><div class="skn">DevOps, Testing &amp; Cloud</div></div><div class="tw"><span class="tag tg">Docker &amp; Compose</span><span class="tag tp">Prometheus &amp; Grafana</span><span class="tag tc2">Pytest / Vitest</span><span class="tag tp">Render / Vercel / Firebase</span><span class="tag tp">GitHub Pages / CI-CD</span><span class="tag tc2">Linux / Structlog</span></div></div>
   </div>
   <div class="rrow rv" id="rings"></div>
 </div></section>
@@ -494,19 +510,21 @@
     <h2 class="sh">My <span>Projects</span></h2>
     <div class="dv" style="margin-bottom:28px;"></div>
   </div>
-  <div class="pf rv">
-    <button class="pfb on" data-c="all">All <span id="ptot" style="opacity:.6;margin-left:4px;"></span></button>
-    <button class="pfb" data-c="analytics">Data Analytics</button>
-    <button class="pfb" data-c="backend">Backend</button>
-    <button class="pfb" data-c="cv">Computer Vision</button>
-    <button class="pfb" data-c="ai">AI Agents</button>
-    <button class="pfb" data-c="frontend">Frontend</button>
+  <div class="pf rv" id="pfbar">
+    <button class="pfb on" data-c="all">All <span id="ptot" style="opacity:.65;margin-left:4px;"></span></button>
+    <button class="pfb" data-c="ai-llm">AI / LLM &amp; RAG</button>
+    <button class="pfb" data-c="cv">Computer Vision &amp; DL</button>
+    <button class="pfb" data-c="backend">Full-Stack &amp; Backend</button>
+    <button class="pfb" data-c="mobile">Android / Mobile</button>
+    <button class="pfb" data-c="analytics">Data Analytics &amp; ML</button>
+    <button class="pfb" data-c="ai">AI Agents &amp; n8n</button>
+    <button class="pfb" data-c="frontend">Frontend &amp; 3D</button>
     <button class="pfb" data-c="systems">Systems / C++</button>
   </div>
-  <div class="pg rv" id="pg"></div>
+  <div id="pg"></div>
   <div style="text-align:center;margin-top:36px;" class="rv">
-    <a href="https://github.com/SarathChandra26" target="_blank" class="btng" style="display:inline-flex;cursor:none;">
-      <i class="fab fa-github"></i>View All 23+ Repos on GitHub
+    <a href="https://github.com/SarathChandra26?tab=repositories" target="_blank" class="btng" style="display:inline-flex;cursor:none;">
+      <i class="fab fa-github"></i>View All 39 Repos on GitHub
     </a>
   </div>
 </div></section>
@@ -580,20 +598,20 @@
       <i class="fas fa-download"></i>Download Resume
     </a>
     <div class="rss" style="margin-top:32px;">
-      <div class="rs"><div class="rsn">23+</div><div class="rsl">GitHub Repos</div></div>
+      <div class="rs"><div class="rsn">39</div><div class="rsl">GitHub Repos</div></div>
       <div class="rs"><div class="rsn">7.9</div><div class="rsl">CGPA</div></div>
       <div class="rs"><div class="rsn">8</div><div class="rsl">Certifications</div></div>
-      <div class="rs"><div class="rsn">3+</div><div class="rsl">Roles</div></div>
+      <div class="rs"><div class="rsn">36+</div><div class="rsl">Shipped Projects</div></div>
     </div>
     <div style="margin-top:24px;padding:22px;background:var(--bgc);border:1px solid var(--bdr);border-radius:14px;text-align:left;">
       <div style="font-family:'DM Mono',monospace;font-size:.68rem;color:var(--txt3);letter-spacing:2px;text-transform:uppercase;margin-bottom:12px;">Highlights</div>
       <div style="display:flex;flex-direction:column;gap:10px;">
         <div style="display:flex;gap:10px;align-items:center;"><i class="fas fa-check-circle" style="color:var(--go);font-size:.82rem;flex-shrink:0;"></i><span style="font-size:.88rem;color:var(--txt2);">Oracle Certified — Java SE 17 Developer</span></div>
         <div style="display:flex;gap:10px;align-items:center;"><i class="fas fa-check-circle" style="color:var(--go);font-size:.82rem;flex-shrink:0;"></i><span style="font-size:.88rem;color:var(--txt2);">Red Hat Certified — DevOps RH134 v9.3</span></div>
-        <div style="display:flex;gap:10px;align-items:center;"><i class="fas fa-check-circle" style="color:var(--go);font-size:.82rem;flex-shrink:0;"></i><span style="font-size:.88rem;color:var(--txt2);">IBM Data Analysis with Python · IBM SQL — Cognitive Class</span></div>
+        <div style="display:flex;gap:10px;align-items:center;"><i class="fas fa-check-circle" style="color:var(--go);font-size:.82rem;flex-shrink:0;"></i><span style="font-size:.88rem;color:var(--txt2);">IBM Data Analysis with Python · IBM SQL · IBM SkillsBuild</span></div>
         <div style="display:flex;gap:10px;align-items:center;"><i class="fas fa-check-circle" style="color:var(--go);font-size:.82rem;flex-shrink:0;"></i><span style="font-size:.88rem;color:var(--txt2);">Microsoft Power BI Data Preparation</span></div>
-        <div style="display:flex;gap:10px;align-items:center;"><i class="fas fa-check-circle" style="color:var(--go);font-size:.82rem;flex-shrink:0;"></i><span style="font-size:.88rem;color:var(--txt2);">EA × Forage — Software Engineering Simulation</span></div>
-        <div style="display:flex;gap:10px;align-items:center;"><i class="fas fa-check-circle" style="color:var(--go);font-size:.82rem;flex-shrink:0;"></i><span style="font-size:.88rem;color:var(--txt2);">Available for immediate internships</span></div>
+        <div style="display:flex;gap:10px;align-items:center;"><i class="fas fa-check-circle" style="color:var(--go);font-size:.82rem;flex-shrink:0;"></i><span style="font-size:.88rem;color:var(--txt2);">EA × Forage &amp; Deloitte × Forage Job Simulations</span></div>
+        <div style="display:flex;gap:10px;align-items:center;"><i class="fas fa-check-circle" style="color:var(--go);font-size:.82rem;flex-shrink:0;"></i><span style="font-size:.88rem;color:var(--txt2);">Available for immediate internships &amp; full-time roles</span></div>
       </div>
     </div>
   </div>
@@ -758,6 +776,29 @@
       <a href="https://drive.google.com/file/d/18LWWXaJlGOJhCyndsa4L8jBmTr3KI4iM/view?usp=sharing" target="_blank" class="cc-viewbtn"><i class="fas fa-external-link-alt"></i>View Certificate</a>
     </div>
 
+    <!-- IBM SkillsBuild Orientation -->
+    <div class="cc cc-ibm">
+      <div class="cc-top">
+        <div class="cci cci-ibm">🎓</div>
+        <div class="ccb">
+          <div class="ccn">IBM SkillsBuild Orientation</div>
+          <div class="ccis">IBM SkillsBuild · Edunet Foundation</div>
+          <div class="cc-tasks">
+            <div class="cc-task">Software Development &amp; Problem-Solving</div>
+            <div class="cc-task">Enterprise use cases &amp; best practices</div>
+          </div>
+          <div class="cc-date"><i class="fas fa-calendar"></i>May 2025 – Jul 2025</div>
+        </div>
+      </div>
+      <div class="cc-preview" style="display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#0f1a2e,#1e3a5f);height:160px;">
+        <div style="text-align:center;padding:20px;">
+          <div style="font-size:2.5rem;margin-bottom:8px;">💼</div>
+          <div style="font-family:'Syne',sans-serif;font-weight:700;color:#67e8f9;font-size:.9rem;">Virtual Internship Program</div>
+          <div style="font-family:'DM Mono',monospace;font-size:.65rem;color:#1f70c1;margin-top:4px;">IBM SkillsBuild · Edunet</div>
+        </div>
+      </div>
+    </div>
+
   </div>
 </div></section>
 
@@ -771,7 +812,7 @@
         <a href="mailto:sarathchandra2006@gmail.com" class="cl"><div class="cli"><i class="fas fa-envelope"></i></div><div><div class="cll">Email</div><div class="clv">sarathchandra2006@gmail.com</div></div></a>
         <a href="tel:+916305482898" class="cl"><div class="cli"><i class="fas fa-phone"></i></div><div><div class="cll">Phone</div><div class="clv">+91 6305482898</div></div></a>
         <a href="https://linkedin.com/in/sarath-chandra-ummadishetty-081426291" target="_blank" class="cl"><div class="cli"><i class="fab fa-linkedin-in"></i></div><div><div class="cll">LinkedIn</div><div class="clv">sarath-chandra-ummadishetty</div></div></a>
-        <a href="https://github.com/SarathChandra26" target="_blank" class="cl"><div class="cli"><i class="fab fa-github"></i></div><div><div class="cll">GitHub</div><div class="clv">SarathChandra26 · 23+ repos</div></div></a>
+        <a href="https://github.com/SarathChandra26" target="_blank" class="cl"><div class="cli"><i class="fab fa-github"></i></div><div><div class="cll">GitHub</div><div class="clv">SarathChandra26 · 39 repos</div></div></a>
       </div>
     </div>
     <div class="fbox rr">
@@ -788,7 +829,7 @@
 
 <footer><div class="container px-4"><div class="fi">
   <div class="fbr">SC.</div>
-  <div class="fcp">Designed &amp; Built by <span>Sarath Chandra Ummadishetty</span> © 2026</div>
+  <div class="fcp">Designed &amp; Built by <span>Sarath Chandra Ummadishetty</span> © 2026 · <a href="https://github.com/SarathChandra26/sarath-s-portfolio" target="_blank" style="color:var(--go);text-decoration:none;">Portfolio Source</a></div>
   <div class="fsc">
     <a href="https://github.com/SarathChandra26" target="_blank"><i class="fab fa-github"></i></a>
     <a href="https://linkedin.com/in/sarath-chandra-ummadishetty-081426291" target="_blank"><i class="fab fa-linkedin-in"></i></a>
@@ -799,164 +840,488 @@
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 <script>
+const ROLE_GROUPS = [
+  { id:'ai-llm',    title:'AI, LLM & RAG Systems',           sub:'Hybrid Search · Local LLMs · Vector Databases · Grounded Assistants', icon:'fa-brain',       badge:'AI / LLM & RAG',        cls:'cb-rag' },
+  { id:'cv',        title:'Computer Vision & Deep Learning', sub:'PyTorch LSTM · WebGL Shaders · CNN / XAI · OpenCV & MediaPipe',       icon:'fa-eye',         badge:'CV & Deep Learning',    cls:'cb-cv'  },
+  { id:'backend',   title:'Full-Stack & Backend Systems',    sub:'ASP.NET Core 8 · FastAPI · Node / Express · Socket.IO · Automation',  icon:'fa-server',      badge:'Full-Stack & Backend',  cls:'cb-be'  },
+  { id:'mobile',    title:'Android & Mobile AI',             sub:'Native Kotlin · Jetpack Compose M3 · Voice AI · Accessibility RPA',   icon:'fa-mobile-alt',  badge:'Android / Mobile',      cls:'cb-mo'  },
+  { id:'analytics', title:'Data Analytics & Machine Learning',sub:'ETL Pipelines · BI Dashboards · RFM / CLV · Churn Prediction',        icon:'fa-chart-bar',   badge:'Data Analytics & ML',   cls:'cb-da'  },
+  { id:'ai',        title:'AI Agents & n8n Automation',      sub:'n8n Workflows · WhatsApp / Slack / Gmail · Autonomous Operations',    icon:'fa-robot',       badge:'AI Agents & n8n',       cls:'cb-au'  },
+  { id:'frontend',  title:'Frontend & 3D Web',               sub:'React 19 · Three.js · GSAP · Tailwind CSS v4 · Responsive UI',        icon:'fa-cube',        badge:'Frontend & 3D',         cls:'cb-fe'  },
+  { id:'systems',   title:'Systems Programming / C++',       sub:'Object-Oriented Architecture · STL · File I/O · Data Structures',     icon:'fa-microchip',   badge:'Systems / C++',         cls:'cb-sy'  },
+];
+
+function termSvg(accent, title, subtitle, lines, footer){
+  const rows = lines.map((l,i)=>`<text x="16" y="${54+i*14}" font-family="monospace" font-size="6.4" fill="${l.c||'#c4b5fd'}">${l.t}</text>`).join('');
+  return `<svg viewBox="0 0 340 160" xmlns="http://www.w3.org/2000/svg"><rect width="340" height="160" fill="#060714"/><rect width="340" height="24" fill="#0c0e24"/><circle cx="14" cy="12" r="4" fill="#f43f5e" opacity=".85"/><circle cx="26" cy="12" r="4" fill="#f59e0b" opacity=".85"/><circle cx="38" cy="12" r="4" fill="#10b981" opacity=".85"/><text x="52" y="15.5" font-family="monospace" font-size="8.5" fill="${accent}">${title}</text><text x="16" y="38" font-family="monospace" font-size="6.5" fill="#6b638a">${subtitle}</text><rect x="12" y="42" width="316" height="72" rx="5" fill="rgba(255,255,255,.02)" stroke="${accent}" stroke-opacity=".28" stroke-width=".7"/>${rows}<rect x="12" y="122" width="316" height="26" rx="4" fill="rgba(124,58,237,.06)" stroke="${accent}" stroke-opacity=".18" stroke-width=".6"/><text x="20" y="138" font-family="monospace" font-size="6.2" fill="#10b981">${footer}</text></svg>`;
+}
+
+window.__FB = {};
+let __fbSeq = 0;
+function ghImg(url, alt, fallbackSvg, isMobile){
+  const k = 'fb' + (++__fbSeq);
+  window.__FB[k] = fallbackSvg;
+  const style = isMobile
+    ? 'width:100%;height:160px;object-fit:contain;display:block;background:radial-gradient(circle at center,#12102a 0%,#060612 100%);'
+    : 'width:100%;height:160px;object-fit:cover;display:block;';
+  return `<img src="${url}" alt="${alt}" style="${style}" loading="lazy" onerror="this.parentElement.innerHTML=window.__FB['${k}']"/>`;
+}
+
 const PROJECTS = [
-  // DATA ANALYTICS — NEW SECTION
+  // ═══ 1. AI, LLM & RAG SYSTEMS ═══
   {
-    id:1, cat:'analytics',
-    name:'AeroMind AI',
-    desc:'Aviation analytics platform processing 85,000+ airports & 67,000+ airline routes. Covers network planning, route profitability, passenger forecasting, revenue management and retail intelligence with executive dashboards.',
-    stack:['Python','SQL','ETL Pipelines','Power BI','Data Warehousing','Forecasting'],
-    gh:'https://github.com/SarathChandra26/AeroMindAI',
-    live:'https://sarathchandra26.github.io/AeroMindAI/frontend/index.html',
-    svg:`<svg viewBox="0 0 340 160" xmlns="http://www.w3.org/2000/svg"><rect width="340" height="160" fill="#060a14"/><rect width="340" height="24" fill="#0a1020"/><circle cx="14" cy="12" r="4" fill="#f43f5e" opacity=".8"/><circle cx="26" cy="12" r="4" fill="#f59e0b" opacity=".8"/><circle cx="38" cy="12" r="4" fill="#10b981" opacity=".8"/><text x="50" y="16" font-family="monospace" font-size="9" fill="#1e3a5f">AeroMind AI — Aviation Analytics</text><text x="10" y="42" font-family="monospace" font-size="7" fill="#4e5568">ROUTE INTELLIGENCE DASHBOARD</text><rect x="10" y="50" width="90" height="50" rx="4" fill="#0a1a2e" stroke="#1f70c1" stroke-width=".5"/><text x="55" y="65" font-family="monospace" font-size="6" fill="#67e8f9" text-anchor="middle">85K+ Airports</text><text x="55" y="77" font-family="monospace" font-size="10" fill="#1f70c1" text-anchor="middle" font-weight="bold">✈</text><text x="55" y="92" font-family="monospace" font-size="6" fill="#4e6080" text-anchor="middle">67K+ Routes</text><rect x="110" y="50" width="90" height="50" rx="4" fill="#0a1a2e" stroke="#10b981" stroke-width=".5"/><text x="155" y="65" font-family="monospace" font-size="6" fill="#6ee7b7" text-anchor="middle">Revenue Forecast</text><polyline points="118,88 130,76 142,80 154,68 166,72 178,60 190,64" fill="none" stroke="#10b981" stroke-width="1.5"/><rect x="210" y="50" width="120" height="50" rx="4" fill="#0a1a2e" stroke="#f59e0b" stroke-width=".5"/><text x="270" y="65" font-family="monospace" font-size="6" fill="#fcd34d" text-anchor="middle">Profitability Analysis</text><rect x="218" y="82" width="14" height="10" rx="1" fill="#10b981"/><rect x="236" y="74" width="14" height="18" rx="1" fill="#1f70c1"/><rect x="254" y="70" width="14" height="22" rx="1" fill="#10b981"/><rect x="272" y="78" width="14" height="14" rx="1" fill="#f59e0b"/><rect x="290" y="66" width="14" height="26" rx="1" fill="#10b981"/><rect x="308" y="72" width="12" height="20" rx="1" fill="#1f70c1"/><rect x="10" y="108" width="320" height="36" rx="4" fill="rgba(31,112,193,.04)" stroke="rgba(31,112,193,.12)" stroke-width=".5"/><text x="22" y="122" font-family="monospace" font-size="6" fill="#67e8f9">✓ ETL Pipelines · Data Warehousing · Power BI · Passenger Forecasting</text><text x="22" y="134" font-family="monospace" font-size="6" fill="#10b981">✓ Market Analysis · Network Planning · Scheduling · Retail Intelligence</text></svg>`
+    id:1, cat:'ai-llm', repo:'shopsense-ai',
+    name:'ShopSense AI — Hybrid Search & Rec Engine',
+    desc:'Production-grade AI shopping discovery platform combining Dense Semantic Search (all-MiniLM-L6-v2 + ChromaDB), SQLite FTS5 BM25 keyword search, Reciprocal Rank Fusion (RRF), multi-factor reranker, 7 recommendation strategies, and grounded Ollama Llama 3.2 3B assistant.',
+    stack:['Python','FastAPI','ChromaDB','SQLite FTS5','SentenceTransformers','Ollama','Streamlit','Docker','Pytest'],
+    gh:'https://github.com/SarathChandra26/shopsense-ai',
+    svg: termSvg('#38bdf8','shopsense_ai/retrieval.py','HYBRID RETRIEVAL + RRF PIPELINE (1,100+ PRODUCTS)',[
+      {t:'Dense: ChromaDB HNSW (all-MiniLM-L6-v2 · 384d)',c:'#67e8f9'},
+      {t:'Sparse: SQLite FTS5 BM25 + Porter Stemming',c:'#a78bfa'},
+      {t:'Fusion: RRF (k=60) → 5-Factor Deterministic Reranker',c:'#fcd34d'},
+      {t:'Eval: Precision@K · Recall@K · MRR · NDCG@K',c:'#6ee7b7'}
+    ],'✓ 26 Pytest Passed · Ollama Llama 3.2 3B + Offline Fallback')
   },
   {
-    id:2, cat:'analytics',
-    name:'Customer360',
-    desc:'End-to-end customer analytics platform with RFM-based segmentation, Customer Lifetime Value (CLV) modelling, and churn risk assessment. Built ETL pipelines on large-scale retail data generating executive KPI dashboards.',
-    stack:['Python','SQL','SQLite','JavaScript','ETL','KPI Dashboards'],
-    gh:'https://github.com/SarathChandra26/Customer360',
-    live:'https://sarathchandra26.github.io/Customer360/frontend/index.html',
-    svg:`<svg viewBox="0 0 340 160" xmlns="http://www.w3.org/2000/svg"><rect width="340" height="160" fill="#060a0a"/><rect width="340" height="24" fill="#0a1414"/><circle cx="14" cy="12" r="4" fill="#f43f5e" opacity=".8"/><circle cx="26" cy="12" r="4" fill="#f59e0b" opacity=".8"/><circle cx="38" cy="12" r="4" fill="#10b981" opacity=".8"/><text x="50" y="16" font-family="monospace" font-size="9" fill="#064d4d">Customer360 — Analytics</text><text x="10" y="42" font-family="monospace" font-size="7" fill="#4e5568">CUSTOMER INTELLIGENCE PLATFORM</text><circle cx="55" cy="80" r="26" fill="none" stroke="#06b6d4" stroke-width="1" stroke-opacity=".3"/><circle cx="55" cy="80" r="26" fill="none" stroke="#10b981" stroke-width="3" stroke-dasharray="56 108" stroke-dashoffset="-20"/><circle cx="55" cy="80" r="26" fill="none" stroke="#f59e0b" stroke-width="3" stroke-dasharray="33 131" stroke-dashoffset="-76"/><circle cx="55" cy="80" r="26" fill="none" stroke="#7c3aed" stroke-width="3" stroke-dasharray="19 145" stroke-dashoffset="-109"/><text x="55" y="84" font-family="monospace" font-size="6" fill="#06b6d4" text-anchor="middle">RFM</text><rect x="100" y="40" width="230" height="20" rx="3" fill="rgba(6,182,212,.05)" stroke="rgba(6,182,212,.15)" stroke-width=".5"/><text x="108" y="54" font-family="monospace" font-size="6" fill="#67e8f9">CLV High  ████████████████  68%</text><rect x="100" y="66" width="230" height="20" rx="3" fill="rgba(16,185,129,.05)" stroke="rgba(16,185,129,.15)" stroke-width=".5"/><text x="108" y="80" font-family="monospace" font-size="6" fill="#6ee7b7">Churn Risk  ██████░░░░░░░░  23%</text><rect x="100" y="92" width="230" height="20" rx="3" fill="rgba(245,158,11,.05)" stroke="rgba(245,158,11,.15)" stroke-width=".5"/><text x="108" y="106" font-family="monospace" font-size="6" fill="#fcd34d">Retention  █████████████░  54%</text><rect x="10" y="120" width="320" height="28" rx="4" fill="rgba(6,182,212,.04)" stroke="rgba(6,182,212,.12)" stroke-width=".5"/><text x="22" y="132" font-family="monospace" font-size="6" fill="#67e8f9">✓ RFM Segmentation · CLV Modelling · Churn Prediction · KPI Dashboards</text><text x="22" y="142" font-family="monospace" font-size="6" fill="#10b981">✓ ETL Pipelines · Retail Transaction Analytics · Executive Reporting</text></svg>`
+    id:2, cat:'ai-llm', repo:'careerpilot-ai',
+    name:'CareerPilot AI — Agentic Career Copilot',
+    desc:'Autonomous agentic career assistant powered by local Ollama (Llama 3.2 3B) with an offline deterministic fallback engine, 12 validated agent tools, 7-factor job matching across 250+ roles, PyMuPDF/DOCX resume parsing, and a 12-page Streamlit UI.',
+    stack:['Python','FastAPI','Ollama','ChromaDB','SQLAlchemy','PyMuPDF','Streamlit','Docker','Pytest'],
+    gh:'https://github.com/SarathChandra26/careerpilot-ai',
+    svg: termSvg('#a78bfa','careerpilot_ai/agent.py','AUTONOMOUS AGENTIC WORKFLOW (12 TOOLS)',[
+      {t:'Resume Parser: PyMuPDF + python-docx + Regex/NER',c:'#c4b5fd'},
+      {t:'Matcher: 7-Factor Weighted Deterministic Scoring',c:'#67e8f9'},
+      {t:'Tools: 12 Pydantic-Validated Tools + SQLite Audit',c:'#fcd34d'},
+      {t:'Coach: STAR Interview Prep & Application Tracker',c:'#6ee7b7'}
+    ],'✓ 100% Local CPU Execution · Zero Paid API Keys')
   },
   {
-    id:3, cat:'analytics',
-    name:'JobPulse',
-    desc:'Career intelligence platform analyzing job market trends, hiring demand, salary insights and skill requirements. Interactive dashboards for career planning and recruitment trend analysis powered by SQL analytics workflows.',
-    stack:['Python','SQL','Data Transformation','Business Intelligence','Dashboard Dev'],
-    gh:'https://github.com/SarathChandra26/JobPulse-AI',
-    live:'https://sarathchandra26.github.io/JobPulse-AI/frontend/index.html',
-    svg:`<svg viewBox="0 0 340 160" xmlns="http://www.w3.org/2000/svg"><rect width="340" height="160" fill="#06060a"/><rect width="340" height="24" fill="#0c0c18"/><circle cx="14" cy="12" r="4" fill="#f43f5e" opacity=".8"/><circle cx="26" cy="12" r="4" fill="#f59e0b" opacity=".8"/><circle cx="38" cy="12" r="4" fill="#10b981" opacity=".8"/><text x="50" y="16" font-family="monospace" font-size="9" fill="#3b1f6e">JobPulse — Career Intelligence</text><text x="10" y="42" font-family="monospace" font-size="7" fill="#4e5568">JOB MARKET ANALYTICS DASHBOARD</text><rect x="10" y="50" width="100" height="90" rx="4" fill="#0c0c18" stroke="#7c3aed" stroke-width=".5"/><text x="60" y="66" font-family="monospace" font-size="6" fill="#a78bfa" text-anchor="middle">Top Skills</text><text x="20" y="80" font-family="monospace" font-size="5.5" fill="#7c3aed">Python  ████████  84%</text><text x="20" y="90" font-family="monospace" font-size="5.5" fill="#7c3aed">SQL     ███████   72%</text><text x="20" y="100" font-family="monospace" font-size="5.5" fill="#7c3aed">React   █████     58%</text><text x="20" y="110" font-family="monospace" font-size="5.5" fill="#7c3aed">Docker  ████      49%</text><text x="20" y="120" font-family="monospace" font-size="5.5" fill="#7c3aed">AWS     ███       41%</text><text x="20" y="130" font-family="monospace" font-size="5.5" fill="#7c3aed">Power BI ███      38%</text><rect x="120" y="50" width="210" height="44" rx="4" fill="#0c0c18" stroke="#f59e0b" stroke-width=".5"/><text x="225" y="66" font-family="monospace" font-size="6" fill="#fcd34d" text-anchor="middle">Salary Trends (₹ LPA)</text><polyline points="130,84 152,76 174,80 196,70 218,72 240,62 262,65 284,58 306,60 320,55" fill="none" stroke="#f59e0b" stroke-width="1.5"/><rect x="120" y="100" width="100" height="40" rx="4" fill="#0c0c18" stroke="#10b981" stroke-width=".5"/><text x="170" y="116" font-family="monospace" font-size="6" fill="#6ee7b7" text-anchor="middle">Hiring Demand</text><text x="170" y="130" font-family="monospace" font-size="10" fill="#10b981" text-anchor="middle" font-weight="bold">↑ 34%</text><rect x="226" y="100" width="104" height="40" rx="4" fill="#0c0c18" stroke="#06b6d4" stroke-width=".5"/><text x="278" y="116" font-family="monospace" font-size="6" fill="#67e8f9" text-anchor="middle">Market Intel</text><text x="278" y="128" font-family="monospace" font-size="5.5" fill="#06b6d4" text-anchor="middle">SQL Analytics</text><text x="278" y="136" font-family="monospace" font-size="5.5" fill="#06b6d4" text-anchor="middle">Powered</text></svg>`
-  },
-  // BACKEND
-  {
-    id:4, cat:'backend',
-    name:'Telemetry Analytics Platform',
-    desc:'Scalable fleet-level telemetry backend with async REST APIs, layered architecture (API → Service → Repository), PostgreSQL time-based partitioning, JSONB/GIN analytics, Redis caching, and Prometheus monitoring.',
-    stack:['FastAPI','Async SQLAlchemy','PostgreSQL','Redis','ARQ','Docker','Prometheus'],
-    gh:'https://github.com/SarathChandra26/telemetry-platform',
-    svg:`<img src="https://drive.google.com/thumbnail?id=1E0nzWu_Pk-jKeGD01052vutRpmdcMlK9&sz=w600" alt="Telemetry Analytics Platform" style="width:100%;height:160px;object-fit:cover;display:block;" loading="lazy" onerror="this.style.background='#0a0a1e'">`
-  },
-  // AI AGENTS
-  {
-    id:5, cat:'ai',
-    name:'AI Document Management Agent',
-    desc:'AI-powered document management workflow using n8n, OneDrive, Google Sheets, and Slack. Automates file sorting, logs activity, and sends team notifications. Features batch processing to prevent API rate limits.',
-    stack:['n8n','OneDrive','Google Sheets','Slack API','REST APIs'],
-    gh:'https://github.com/SarathChandra26/AI_Document_Management-Ai-Agent-',
-    svg:`<svg viewBox="0 0 340 160" xmlns="http://www.w3.org/2000/svg"><rect width="340" height="160" fill="#0f0a00"/><rect width="340" height="24" fill="#1a1000"/><circle cx="14" cy="12" r="4" fill="#f43f5e" opacity=".8"/><circle cx="26" cy="12" r="4" fill="#f59e0b" opacity=".8"/><circle cx="38" cy="12" r="4" fill="#10b981" opacity=".8"/><text x="50" y="16" font-family="monospace" font-size="9" fill="#5c4200">doc_agent.n8n</text><rect x="10" y="60" width="58" height="28" rx="5" fill="#78350f" stroke="#f59e0b" stroke-width="1"/><text x="39" y="73" font-family="monospace" font-size="6" fill="#fcd34d" text-anchor="middle">📁 OneDrive</text><text x="39" y="82" font-family="monospace" font-size="5.5" fill="#f59e0b" text-anchor="middle">Trigger</text><line x1="68" y1="74" x2="94" y2="74" stroke="#f59e0b" stroke-width="1" stroke-dasharray="3,2"/><polygon points="92,71 99,74 92,77" fill="#f59e0b"/><rect x="99" y="60" width="58" height="28" rx="5" fill="#1e3a5f" stroke="#06b6d4" stroke-width="1"/><text x="128" y="73" font-family="monospace" font-size="6" fill="#67e8f9" text-anchor="middle">🤖 AI Sort</text><text x="128" y="82" font-family="monospace" font-size="5.5" fill="#06b6d4" text-anchor="middle">Classify</text><line x1="157" y1="74" x2="183" y2="74" stroke="#06b6d4" stroke-width="1" stroke-dasharray="3,2"/><polygon points="181,71 188,74 181,77" fill="#06b6d4"/><rect x="188" y="60" width="58" height="28" rx="5" fill="#14291a" stroke="#10b981" stroke-width="1"/><text x="217" y="73" font-family="monospace" font-size="6" fill="#6ee7b7" text-anchor="middle">📊 Sheets</text><text x="217" y="82" font-family="monospace" font-size="5.5" fill="#10b981" text-anchor="middle">Log</text><line x1="246" y1="74" x2="272" y2="74" stroke="#10b981" stroke-width="1" stroke-dasharray="3,2"/><polygon points="270,71 277,74 270,77" fill="#10b981"/><rect x="277" y="60" width="52" height="28" rx="5" fill="#2d1b4e" stroke="#a78bfa" stroke-width="1"/><text x="303" y="73" font-family="monospace" font-size="6" fill="#c4b5fd" text-anchor="middle">🔔 Slack</text><text x="303" y="82" font-family="monospace" font-size="5.5" fill="#a78bfa" text-anchor="middle">Notify</text><rect x="10" y="104" width="320" height="42" rx="5" fill="rgba(245,158,11,.04)" stroke="rgba(245,158,11,.12)" stroke-width=".5"/><text x="22" y="118" font-family="monospace" font-size="6" fill="#f59e0b">✓ Files Processed: 1,247 today · Batch: 50 max (rate limit safe)</text><text x="22" y="130" font-family="monospace" font-size="6" fill="#10b981">✓ Sorted: 892 · Logged: 892 · Slack alerts: 43 · Errors: 0</text><text x="22" y="142" font-family="monospace" font-size="6" fill="#4e4568">⭐ 2 stars on GitHub</text></svg>`
+    id:3, cat:'ai-llm', repo:'unimate-ai',
+    name:'UniMate AI — Student Intelligence Platform',
+    desc:'Zero-cost locally hosted RAG platform unifying 5 academic modules (StudyMate, CampusConnect, LabGuide, PlacementReady, SemesterSync) over a shared ChromaDB + SentenceTransformers ingestion pipeline, SQLite memory, and Ollama LLM.',
+    stack:['Python','FastAPI','ChromaDB','SentenceTransformers','Ollama','SQLAlchemy','Streamlit','PyMuPDF'],
+    gh:'https://github.com/SarathChandra26/unimate-ai',
+    svg: termSvg('#06b6d4','unimate_ai/rag_router.py','UNIFIED 5-MODULE ACADEMIC RAG ENGINE',[
+      {t:'StudyMate · CampusConnect · LabGuide · PlacementReady',c:'#67e8f9'},
+      {t:'SemesterSync: Deadline & Exam Conflict Detection',c:'#fcd34d'},
+      {t:'RAG: RecursiveTokenChunker → all-MiniLM-L6-v2',c:'#c4b5fd'},
+      {t:'Storage: ChromaDB Vectors + SQLite Relational DB',c:'#6ee7b7'}
+    ],'✓ Verified Source Citations + Offline Grounded Synthesizer')
   },
   {
-    id:6, cat:'ai',
-    name:'Email Automation AI Agent',
-    desc:'AI-Powered Email Automation Agent built with n8n. Automatically categorizes, filters, and responds to emails. Supports IMAP, Gmail, Outlook & integrates with Slack and Google Sheets for logging.',
-    stack:['n8n','Gmail API','IMAP','Outlook','Slack API','Google Sheets'],
-    gh:'https://github.com/SarathChandra26/Email-Automation-AI-Agent-',
-    svg:`<img src="https://drive.google.com/thumbnail?id=1ywcrLuDIKh8i5aI4qQ_W5ivrstuU6upO&sz=w600" alt="Email Automation AI Agent" style="width:100%;height:160px;object-fit:cover;display:block;" loading="lazy" onerror="this.style.background='#0a0a1e'">`
+    id:4, cat:'ai-llm', repo:'rag-system',
+    name:'Modular RAG Pipeline',
+    desc:'Clean, modular Retrieval-Augmented Generation pipeline implementing PyPDF multi-page ingestion, text cleaning, adaptive semantic chunking, all-MiniLM-L6-v2 embeddings, persistent ChromaDB storage, BM25 ranking, and OpenRouter Llama 3 8B generation.',
+    stack:['Python','ChromaDB','SentenceTransformers','OpenRouter LLM','PyPDF','rank_bm25'],
+    gh:'https://github.com/SarathChandra26/rag-system',
+    svg: termSvg('#f59e0b','rag_system/orchestrator.py','END-TO-END PDF RETRIEVAL PIPELINE',[
+      {t:'PDF → Ingestion → Cleaning → Adaptive Chunking',c:'#fcd34d'},
+      {t:'Embeddings: all-MiniLM-L6-v2 → ChromaDB (DuckDB)',c:'#67e8f9'},
+      {t:'Retriever: Cosine Similarity + BM25 Ranking',c:'#c4b5fd'},
+      {t:'Generator: OpenRouter (meta-llama/llama3-8b)',c:'#6ee7b7'}
+    ],'✓ Modular Ingestion · Embedding · Retrieval · Generation')
   },
-  // COMPUTER VISION
+
+  // ═══ 2. COMPUTER VISION & DEEP LEARNING ═══
   {
-    id:7, cat:'cv',
-    name:'Parking Space Picker',
-    desc:'Computer vision system to detect occupied and vacant parking slots from image frames. Integrates real-time camera input for live monitoring with a dynamic availability display interface.',
-    stack:['Python','OpenCV','Pickle','NumPy','cv2.VideoCapture'],
+    id:5, cat:'cv', repo:'PROJECT-ECHO',
+    name:'PROJECT ECHO — The Enemy Remembers',
+    desc:'3D first-person survival game powered by a real 2-layer PyTorch LSTM neural network that records player trajectories at 8 Hz in Round 1, trains asynchronously, and dispatches 8 autonomous combat drones (A–H) to predict and intercept your route in Round 2+.',
+    stack:['PyTorch LSTM','Three.js','TypeScript','Rapier3D WASM','FastAPI','SQLite','Chart.js','Vite'],
+    gh:'https://github.com/SarathChandra26/PROJECT-ECHO',
+    svg: ghImg('https://raw.githubusercontent.com/SarathChandra26/PROJECT-ECHO/main/documentation/screenshots/gameplay-hybrid-drone.jpg','PROJECT ECHO 3D LSTM Survival Game',termSvg('#f59e0b','lstm/model.py','3D FPS + REAL-TIME PYTORCH LSTM ADAPTIVE AI',[{t:'2-Layer PyTorch LSTM (15 features × 20 steps)',c:'#fcd34d'},{t:'8 Autonomous Combat Drones + A* NavGrid',c:'#67e8f9'}],'✓ Three.js · Rapier3D WASM · FastAPI · Live Loss Charts'),false)
+  },
+  {
+    id:6, cat:'cv', repo:'AI-Vision-City',
+    name:'AI Vision City — 3D DL Segmentation Game',
+    desc:'Playable 3D third-person open-world computer vision game built with Three.js and custom WebGL 2.0 / GLSL shaders, letting players switch live between 7 vision modes (Semantic, Instance, Panoptic, Sobel Edge, Depth, Tactical Threat Scan) plus an interactive U-Net & DL Lab.',
+    stack:['Three.js','WebGL / GLSL','JavaScript','Vite','Electron','U-Net / SegFormer','KaTeX'],
+    gh:'https://github.com/SarathChandra26/AI-Vision-City',
+    svg: termSvg('#f59e0b','src/shaders/segmentation.glsl','REAL-TIME 3D WEBGL IMAGE SEGMENTATION',[
+      {t:'[1] Normal PBR   [2] Semantic   [3] Instance IDs',c:'#fcd34d'},
+      {t:'[4] Panoptic     [5] Threat     [6] Sobel 3x3 Edge',c:'#67e8f9'},
+      {t:'[7] Linearized Depth Estimation + Scanner HUD',c:'#c4b5fd'},
+      {t:'U-Net Academic Lab: Skip Connections & IoU/Dice',c:'#6ee7b7'}
+    ],'✓ Three.js r160 · Multi-Target GLSL · Offline Electron App')
+  },
+  {
+    id:7, cat:'cv', repo:'AgriVision-AI-Plant-Disease-Diagnosis-System',
+    name:'AgriVision AI — Grad-CAM Plant Diagnosis',
+    desc:'Explainable AI plant disease diagnosis pipeline built with EfficientNetV2-B0 (TensorFlow/Keras), generating Grad-CAM visual heatmaps over infected leaf regions alongside OpenCV preprocessing and agronomic diagnostic rules.',
+    stack:['Python','TensorFlow','EfficientNetV2','Grad-CAM','OpenCV','NumPy'],
+    gh:'https://github.com/SarathChandra26/AgriVision-AI-Plant-Disease-Diagnosis-System',
+    svg: ghImg('https://raw.githubusercontent.com/SarathChandra26/AgriVision-AI-Plant-Disease-Diagnosis-System/main/gradcam_output.jpg','AgriVision AI Grad-CAM Output',termSvg('#10b981','explainability/gradcam.py','EFFICIENTNETV2-B0 + GRAD-CAM XAI',[{t:'Backbone: EfficientNetV2-B0 (300x300)',c:'#6ee7b7'},{t:'Grad-CAM Heatmap Localization + Rule Engine',c:'#fcd34d'}],'✓ Explainable Visual Disease Localization'),false)
+  },
+  {
+    id:8, cat:'cv', repo:'Image-Based-Plant-Disease-Smart-Health-Detection-System',
+    name:'Plant Disease & Smart Health Detection',
+    desc:'Offline AI plant health system combining MobileNetV2 transfer learning, OpenCV leaf area damage quantification, environmental stress detection, 0–100 health scoring, severity grading, and actionable care recommendations in Streamlit.',
+    stack:['Python','MobileNetV2','TensorFlow','OpenCV','Streamlit','NumPy'],
+    gh:'https://github.com/SarathChandra26/Image-Based-Plant-Disease-Smart-Health-Detection-System',
+    svg:`<img src="https://drive.google.com/thumbnail?id=1KgOI3sQB9Ol-EwGWHR3AvrqbOd-UfBuJ&sz=w600" alt="Plant Disease Detection" style="width:100%;height:160px;object-fit:cover;display:block;" loading="lazy" onerror="this.src='https://raw.githubusercontent.com/SarathChandra26/Image-Based-Plant-Disease-Smart-Health-Detection-System/main/Screenshot%202026-03-02%20142652.png'">`
+  },
+  {
+    id:9, cat:'cv', repo:'Smart-Parking-Slot-Detection-System',
+    name:'Smart Parking Slot Detection System',
+    desc:'Multi-camera web-based parking occupancy monitoring system built with Flask, OpenCV, cvzone, NumPy, and SQLite (parking.db). Tracks multiple live camera streams concurrently and exposes slot vacancy analytics via web dashboard.',
+    stack:['Python','Flask','OpenCV','cvzone','SQLite','HTML/CSS/JS'],
+    gh:'https://github.com/SarathChandra26/Smart-Parking-Slot-Detection-System',
+    svg: termSvg('#06b6d4','camera_processor.py','MULTI-CAMERA FLASK PARKING MONITOR',[
+      {t:'Cameras: camera1.py · camera2.py · camera3.py',c:'#67e8f9'},
+      {t:'Vision: OpenCV + cvzone Real-Time Slot State',c:'#fcd34d'},
+      {t:'Backend: Flask (app.py) + SQLite (parking.db)',c:'#c4b5fd'},
+      {t:'UI: Live Slot Grid & Occupancy Dashboard',c:'#6ee7b7'}
+    ],'✓ Multi-Feed Video Processing · SQLite Persistence')
+  },
+  {
+    id:10, cat:'cv', repo:'Parking-Space-Picker',
+    name:'Parking Space Picker (OpenCV CV)',
+    desc:'Real-time computer vision parking slot detection pipeline using grayscale conversion, Gaussian blur, adaptive thresholding, median blur, dilation, and white-pixel intensity counting over pre-marked Pickle slot coordinates.',
+    stack:['Python','OpenCV','cvzone','NumPy','Pickle'],
+    gh:'https://github.com/SarathChandra26/Parking-Space-Picker',
+    svg: ghImg('https://raw.githubusercontent.com/SarathChandra26/Parking-Space-Picker/main/carParkImg.png','Parking Space Picker',termSvg('#06b6d4','ParkingSpacePicker.py','OPENCV REAL-TIME SLOT DETECTOR',[{t:'Grayscale → Blur → Adaptive Threshold → Dilate',c:'#67e8f9'}],'✓ Free vs Occupied Live Counter'),false)
+  },
+  {
+    id:11, cat:'cv', repo:'ParkingSpacePicker',
+    name:'Parking Space Picker (Prototype)',
+    desc:'Foundational OpenCV & cvzone parking space detection prototype enabling interactive parking ROI annotation (CarParkPos.pkl) and live frame-by-frame vacancy visualization from parking lot video footage.',
+    stack:['Python','OpenCV','Pickle','NumPy','cvzone'],
     gh:'https://github.com/SarathChandra26/ParkingSpacePicker',
     svg:`<img src="https://drive.google.com/thumbnail?id=1LDs_MAf7eSDpvTN74N9u8WH_aYtdtVGu&sz=w600" alt="Parking Space Picker" style="width:100%;height:160px;object-fit:cover;display:block;" loading="lazy" onerror="this.style.background='#0a0a1e'">`
   },
   {
-    id:8, cat:'cv',
-    name:'Speed Detection System',
-    desc:'Real-time vehicle speed detection using Python and OpenCV. Processes video streams to track vehicle movement, calculate speed, and flag violations with live overlay on video frames.',
-    stack:['Python','OpenCV','NumPy','cv2','Video Processing'],
+    id:12, cat:'cv', repo:'Speed-detection',
+    name:'Vehicle Speed Detection System',
+    desc:'Real-time vehicle speed estimation and overspeed flagging system built with Python, OpenCV, and Haar cascade vehicle detection (vech.xml), tracking motion across reference lines with live HUD overlays.',
+    stack:['Python','OpenCV','Haar Cascades','NumPy','Video Processing'],
     gh:'https://github.com/SarathChandra26/Speed-detection',
-    svg:`<svg viewBox="0 0 340 160" xmlns="http://www.w3.org/2000/svg"><rect width="340" height="160" fill="#0a0800"/><rect width="340" height="24" fill="#140f00"/><circle cx="14" cy="12" r="4" fill="#f43f5e" opacity=".8"/><circle cx="26" cy="12" r="4" fill="#f59e0b" opacity=".8"/><circle cx="38" cy="12" r="4" fill="#10b981" opacity=".8"/><text x="50" y="16" font-family="monospace" font-size="9" fill="#6b5200">speed_detector.py</text><rect x="10" y="30" width="200" height="100" rx="4" fill="#100c00" stroke="#f59e0b" stroke-width=".5" stroke-opacity=".4"/><text x="16" y="45" font-family="monospace" font-size="6" fill="#4e4568">VIDEO FRAME — LIVE</text><line x1="16" y1="90" x2="205" y2="90" stroke="#f59e0b" stroke-width=".5" stroke-dasharray="4,4" opacity=".4"/><rect x="40" y="80" width="28" height="14" rx="2" fill="none" stroke="#10b981" stroke-width="1.5"/><text x="54" y="90" font-family="monospace" font-size="5" fill="#10b981" text-anchor="middle">32km/h</text><rect x="110" y="62" width="30" height="14" rx="2" fill="none" stroke="#f43f5e" stroke-width="1.5"/><text x="125" y="72" font-family="monospace" font-size="5" fill="#f43f5e" text-anchor="middle">68km/h⚠</text><rect x="160" y="76" width="28" height="14" rx="2" fill="none" stroke="#10b981" stroke-width="1.5"/><text x="174" y="86" font-family="monospace" font-size="5" fill="#10b981" text-anchor="middle">41km/h</text><text x="16" y="118" font-family="monospace" font-size="6" fill="#f59e0b">FPS: 30 · Vehicles: 3 · Violations: 1</text><rect x="222" y="30" width="112" height="100" rx="4" fill="#100c00" stroke="#f59e0b" stroke-width=".5" stroke-opacity=".4"/><text x="228" y="46" font-family="monospace" font-size="6" fill="#f59e0b">SPEED LOG</text><text x="228" y="60" font-family="monospace" font-size="6" fill="#10b981">CAR-01  32 km/h ✓</text><text x="228" y="72" font-family="monospace" font-size="6" fill="#f43f5e">CAR-02  68 km/h ⚠</text><text x="228" y="84" font-family="monospace" font-size="6" fill="#10b981">CAR-03  41 km/h ✓</text><text x="228" y="100" font-family="monospace" font-size="5.5" fill="#4e4568">Limit: 60 km/h</text><text x="228" y="112" font-family="monospace" font-size="5.5" fill="#4e4568">OpenCV · Python</text></svg>`
+    svg:`<svg viewBox="0 0 340 160" xmlns="http://www.w3.org/2000/svg"><rect width="340" height="160" fill="#0a0800"/><rect width="340" height="24" fill="#140f00"/><circle cx="14" cy="12" r="4" fill="#f43f5e" opacity=".8"/><circle cx="26" cy="12" r="4" fill="#f59e0b" opacity=".8"/><circle cx="38" cy="12" r="4" fill="#10b981" opacity=".8"/><text x="50" y="16" font-family="monospace" font-size="9" fill="#6b5200">speed_detector.py</text><rect x="10" y="30" width="200" height="100" rx="4" fill="#100c00" stroke="#f59e0b" stroke-width=".5" stroke-opacity=".4"/><text x="16" y="45" font-family="monospace" font-size="6" fill="#4e4568">VIDEO FRAME — LIVE</text><line x1="16" y1="90" x2="205" y2="90" stroke="#f59e0b" stroke-width=".5" stroke-dasharray="4,4" opacity=".4"/><rect x="40" y="80" width="28" height="14" rx="2" fill="none" stroke="#10b981" stroke-width="1.5"/><text x="54" y="90" font-family="monospace" font-size="5" fill="#10b981" text-anchor="middle">32km/h</text><rect x="110" y="62" width="30" height="14" rx="2" fill="none" stroke="#f43f5e" stroke-width="1.5"/><text x="125" y="72" font-family="monospace" font-size="5" fill="#f43f5e" text-anchor="middle">68km/h⚠</text><rect x="160" y="76" width="28" height="14" rx="2" fill="none" stroke="#10b981" stroke-width="1.5"/><text x="174" y="86" font-family="monospace" font-size="5" fill="#10b981" text-anchor="middle">41km/h</text><text x="16" y="118" font-family="monospace" font-size="6" fill="#f59e0b">FPS: 30 · Vehicles: 3 · Violations: 1</text><rect x="222" y="30" width="112" height="100" rx="4" fill="#100c00" stroke="#f59e0b" stroke-width=".5" stroke-opacity=".4"/><text x="228" y="46" font-family="monospace" font-size="6" fill="#f59e0b">SPEED LOG</text><text x="228" y="60" font-family="monospace" font-size="6" fill="#10b981">CAR-01 32 km/h ✓</text><text x="228" y="72" font-family="monospace" font-size="6" fill="#f43f5e">CAR-02 68 km/h ⚠</text><text x="228" y="84" font-family="monospace" font-size="6" fill="#10b981">CAR-03 41 km/h ✓</text><text x="228" y="100" font-family="monospace" font-size="5.5" fill="#4e4568">Limit: 60 km/h</text><text x="228" y="112" font-family="monospace" font-size="5.5" fill="#4e4568">OpenCV · Python</text></svg>`
   },
   {
-    id:9, cat:'cv',
-    name:'Plant Disease Detection Web App',
-    desc:'Full-stack web application for plant disease detection using a CNN-based deep learning model. 90%+ accuracy across 15 categories with severity classification through Streamlit UI.',
-    stack:['Python','Streamlit','TensorFlow','OpenCV','CNN','NumPy'],
-    gh:'https://github.com/SarathChandra26',
-    svg:`<img src="https://drive.google.com/thumbnail?id=1KgOI3sQB9Ol-EwGWHR3AvrqbOd-UfBuJ&sz=w600" alt="Plant Disease Detection" style="width:100%;height:160px;object-fit:cover;display:block;" loading="lazy" onerror="this.style.background='#0a0a1e'">`
-  },
-  {
-    id:10, cat:'cv',
-    name:'Virtual Mouse — Hand Gesture Control',
-    desc:'Touchless virtual mouse using hand-gesture recognition with OpenCV and MediaPipe. Real-time hand landmark detection maps finger movements to cursor position for click, scroll and drag operations.',
+    id:13, cat:'cv', repo:'AI-Virtual-Mouse',
+    name:'AI Virtual Mouse — Gesture Control',
+    desc:'Touchless virtual mouse powered by MediaPipe hand landmarks and OpenCV. Maps index/middle finger coordinates with smooth interpolation and mirror view for cursor movement, left/right clicks, and touchless desktop control.',
     stack:['Python','OpenCV','MediaPipe','NumPy','PyAutoGUI'],
-    gh:'https://github.com/SarathChandra26',
-    svg:`<img src="https://drive.google.com/thumbnail?id=17l9tuqS0dtv0wNeHgGg3zUszPuc7Frv7&sz=w600" alt="Virtual Mouse" style="width:100%;height:160px;object-fit:cover;display:block;" loading="lazy" onerror="this.style.background='#0a0a1e'">`
+    gh:'https://github.com/SarathChandra26/AI-Virtual-Mouse',
+    svg:`<img src="https://drive.google.com/thumbnail?id=17l9tuqS0dtv0wNeHgGg3zUszPuc7Frv7&sz=w600" alt="AI Virtual Mouse" style="width:100%;height:160px;object-fit:cover;display:block;" loading="lazy" onerror="this.style.background='#0a0a1e'">`
   },
-  // AI AUTOMATION
   {
-    id:11, cat:'ai',
-    name:'Cloud Drive Document Management',
-    desc:'AI agent for intelligent cloud document management with automated file classification, routing, and organization across cloud storage platforms using n8n workflows and REST APIs.',
-    stack:['Python','n8n','REST APIs','Google APIs','Cloud Storage'],
+    id:14, cat:'cv', repo:'HandTracking-',
+    name:'Real-Time Hand Tracking Module',
+    desc:'Modular Python computer vision library (HandTrackingModule.py) built on MediaPipe and OpenCV for real-time 21-point hand landmark detection, coordinate tracking, and gesture recognition.',
+    stack:['Python','MediaPipe','OpenCV','Computer Vision'],
+    gh:'https://github.com/SarathChandra26/HandTracking-',
+    svg: termSvg('#10b981','HandTrackingModule.py','MEDIAPIPE 21-LANDMARK VISION MODULE',[
+      {t:'class handDetector(mode=False, maxHands=2):',c:'#6ee7b7'},
+      {t:'  findHands(img) → Draw 21 Landmark Connections',c:'#67e8f9'},
+      {t:'  findPosition(img) → [id, cx, cy] Coordinates',c:'#fcd34d'},
+      {t:'  Reusable Core for Virtual Mouse & Sign AI',c:'#c4b5fd'}
+    ],'✓ Real-Time FPS Tracking · Modular Python API')
+  },
+
+  // ═══ 3. FULL-STACK & BACKEND SYSTEMS ═══
+  {
+    id:15, cat:'backend', repo:'CampusLost-',
+    name:'CampusLost — Campus Lost & Found Portal',
+    desc:'Centralized campus Lost & Found portal built with ASP.NET Core 8 Web API (C#), Entity Framework Core 8, ASP.NET Identity, JWT Bearer Authentication, SQL Server, rule-based item matching, photo uploads, notifications, and Bootstrap 5 admin/student portals.',
+    stack:['C# (.NET 8)','ASP.NET Core API','EF Core 8','SQL Server','JWT / Identity','Swagger','Bootstrap 5'],
+    gh:'https://github.com/SarathChandra26/CampusLost-',
+    svg: termSvg('#7c3aed','Controllers/ItemsController.cs','ASP.NET CORE 8 + EF CORE + SQL SERVER',[
+      {t:'Controllers: Auth · Items · Claims · Admin · Lookups',c:'#c4b5fd'},
+      {t:'Services: ItemMatchingService · JwtTokenService',c:'#67e8f9'},
+      {t:'DB: SQL Server + EF Core Migrations & Seeder',c:'#fcd34d'},
+      {t:'Frontend: Multi-Page Portal + In-App Notifications',c:'#6ee7b7'}
+    ],'✓ Role-Based Auth · Swagger Docs · Rule-Based Matching')
+  },
+  {
+    id:16, cat:'backend', repo:'telemetry-platform',
+    name:'Telemetry Analytics Platform',
+    desc:'Production-grade distributed fleet telemetry ingestion & analytics backend with async FastAPI, PostgreSQL 16 (monthly RANGE partitioning, JSONB/GIN), Redis 7 rate limiting & cache-aside, ARQ background workers, structlog, Prometheus + Grafana, and Docker.',
+    stack:['FastAPI','Async SQLAlchemy','PostgreSQL 16','Redis 7','ARQ','Docker','Prometheus','Grafana'],
+    gh:'https://github.com/SarathChandra26/telemetry-platform',
+    svg:`<img src="https://drive.google.com/thumbnail?id=1E0nzWu_Pk-jKeGD01052vutRpmdcMlK9&sz=w600" alt="Telemetry Analytics Platform" style="width:100%;height:160px;object-fit:cover;display:block;" loading="lazy" onerror="this.src='https://raw.githubusercontent.com/SarathChandra26/telemetry-platform/main/Dashboard(1).png'">`
+  },
+  {
+    id:17, cat:'backend', repo:'SketchSync',
+    name:'SketchSync — Collaborative Whiteboard',
+    desc:'Real-time multi-user collaborative drawing whiteboard built with TypeScript, HTML5 Canvas, Vite, Express.js, and Socket.IO using room-based state synchronization and clean vector stroke architecture.',
+    stack:['TypeScript','Express.js','Socket.IO','HTML5 Canvas','Vite','Node.js'],
+    gh:'https://github.com/SarathChandra26/SketchSync',
+    live:'https://sketchsync-qty9.onrender.com/',
+    svg: termSvg('#06b6d4','server/server.ts','REAL-TIME SOCKET.IO VECTOR WHITEBOARD',[
+      {t:'Client: TypeScript + HTML5 Canvas Vector Strokes',c:'#67e8f9'},
+      {t:'Server: Express 5 + Socket.IO 4.8 Room Sync',c:'#fcd34d'},
+      {t:'Architecture: Modular Client/Server Protocol',c:'#c4b5fd'},
+      {t:'Deploy: Live Production Build on Render',c:'#6ee7b7'}
+    ],'✓ Instant Multi-Device Sync · Room Isolation')
+  },
+  {
+    id:18, cat:'backend', repo:'bfhl-project',
+    name:'Tree Hierarchy Explorer (BFHL Challenge)',
+    desc:'Full-stack graph & tree hierarchy explorer built for the SRM × Bajaj Finserv Health Full Stack Engineering Challenge. Implements POST /bfhl REST API with DFS cycle detection, duplicate edge filtering, tree depth calculation, and interactive frontend.',
+    stack:['Node.js','Express.js','JavaScript','DFS Graph Logic','REST API','HTML5/CSS3'],
+    gh:'https://github.com/SarathChandra26/bfhl-project',
+    live:'https://bfhl-project-yymr.onrender.com',
+    svg: termSvg('#10b981','POST /bfhl — server.js','SRM × BAJAJ FINSERV HEALTH CHALLENGE',[
+      {t:'Input: ["A->B", "A->C", "B->D"] Edge Parser',c:'#6ee7b7'},
+      {t:'Engine: Adjacency Map + DFS Cycle Detection',c:'#67e8f9'},
+      {t:'Output: Hierarchies · Depth · Invalid · Duplicates',c:'#fcd34d'},
+      {t:'UI: Interactive Tree Visualizer (Render Live)',c:'#c4b5fd'}
+    ],'✓ Multi-Tree Support · Longest Path Depth Analysis')
+  },
+  {
+    id:19, cat:'backend', repo:'Expense-Tracker',
+    name:'Full-Stack Expense Tracker',
+    desc:'Full-stack personal finance and expense tracking web application built with Node.js, Express 5, MongoDB with Mongoose schemas, authentication routing, and interactive expense management UI deployed on Render.',
+    stack:['Node.js','Express 5','MongoDB','Mongoose','HTML5/CSS3','REST API'],
+    gh:'https://github.com/SarathChandra26/Expense-Tracker',
+    live:'https://expense-tracker-dazo.onrender.com/',
+    svg: termSvg('#f59e0b','server.js — Express + Mongoose','FULL-STACK MERN EXPENSE MANAGER',[
+      {t:'Routes: /api/expenses · /routes/auth Middleware',c:'#fcd34d'},
+      {t:'Models: Mongoose Expense & User Schemas',c:'#6ee7b7'},
+      {t:'Frontend: Static Views + Responsive Forms',c:'#67e8f9'},
+      {t:'Database: MongoDB Atlas Persistence',c:'#c4b5fd'}
+    ],'✓ Deployed Live on Render · CRUD + Auth Routes')
+  },
+  {
+    id:20, cat:'backend', repo:'daikibo-telemetry-solution',
+    name:'Daikibo IIoT Telemetry Unifier',
+    desc:'Industrial IoT data transformation script converting two heterogeneous telemetry JSON formats into a single unified schema with ISO-8601 to epoch-millisecond timestamp normalization and structured location parsing.',
+    stack:['Python','JSON','Schema Mapping','ISO Timestamp Normalization'],
+    gh:'https://github.com/SarathChandra26/daikibo-telemetry-solution',
+    svg: termSvg('#86bc25','main.py — IIoT Schema Mapper','DELOITTE SIMULATION · TELEMETRY UNIFIER',[
+      {t:'Input A: ISO Timestamps + Nested Location String',c:'#c4b5fd'},
+      {t:'Input B: Epoch ms + Structured Device Telemetry',c:'#67e8f9'},
+      {t:'Transform: Unified JSON Output (data-result.json)',c:'#fcd34d'},
+      {t:'Validation: Exact Schema & Timestamp Parity',c:'#6ee7b7'}
+    ],'✓ Pure Python Transformation Pipeline')
+  },
+  {
+    id:21, cat:'backend', repo:'PYTHON_AUTOMATION',
+    name:'Python Automation Utilities Suite',
+    desc:'Collection of standalone Python utility and automation tools featuring currency_converter.py, Morse_Code_Converter.py, youtube_downloader.py, version_control.py, and an interactive Streamlit web dashboard.',
+    stack:['Python','Streamlit','Automation','CLI Utilities'],
+    gh:'https://github.com/SarathChandra26/PYTHON_AUTOMATION',
+    svg: termSvg('#a78bfa','PYTHON_AUTOMATION/','MULTI-UTILITY PYTHON AUTOMATION SUITE',[
+      {t:'├── currency_converter.py  ├── youtube_downloader.py',c:'#c4b5fd'},
+      {t:'├── Morse_Code_Converter.py ├── version_control.py',c:'#67e8f9'},
+      {t:'└── streamlitapp.py (Unified Web Interface)',c:'#fcd34d'},
+      {t:'Modular Scripts for Daily Workflow Productivity',c:'#6ee7b7'}
+    ],'✓ CLI + Streamlit Interactive Tools')
+  },
+
+  // ═══ 4. ANDROID & MOBILE AI ═══
+  {
+    id:22, cat:'mobile', repo:'Blue-AI-Assistant',
+    name:'BLUE — Native Android AI Voice Assistant',
+    desc:'Native Android (Kotlin, Jetpack Compose M3) AI voice assistant powered by ElevenLabs Jessica Voice, Groq LPU (Llama 3.3 70B & 3.1 8B), polyglot speech understanding (English, Telugu, Hindi, Lambadi), AccessibilityService screen intelligence (<50ms), relationship memory, and hands-free RPA workflows.',
+    stack:['Kotlin','Jetpack Compose M3','Android Accessibility','Groq LPU (Llama 3.3)','ElevenLabs API','SpeechRecognizer'],
+    gh:'https://github.com/SarathChandra26/Blue-AI-Assistant',
+    svg: ghImg('https://raw.githubusercontent.com/SarathChandra26/Blue-AI-Assistant/main/assets/screenshots/blue_v5_home.png','BLUE Native Android AI Voice Assistant',termSvg('#34d399','com.example.jarvis','NATIVE KOTLIN + JETPACK COMPOSE VOICE AI',[{t:'Groq LPU Llama 3.3 70B (~300ms) + ElevenLabs',c:'#6ee7b7'},{t:'Polyglot: EN · TE · HI · Lambadi + Screen Reader',c:'#67e8f9'}],'✓ 100% Kotlin · Continuous Voice Chat · RPA'),true)
+  },
+
+  // ═══ 5. DATA ANALYTICS & ML ═══
+  {
+    id:23, cat:'analytics', repo:'AeroMindAI',
+    name:'AeroMind AI — Aviation Analytics',
+    desc:'Enterprise aviation analytics platform inspired by Sabre Airline Solutions processing 85,000+ airports & 67,000+ airline routes. Covers route intelligence, revenue forecasting, profitability analysis, and executive BI dashboards.',
+    stack:['Python','SQL','Plotly','Scikit-learn','ETL Pipelines','Data Warehousing'],
+    gh:'https://github.com/SarathChandra26/AeroMindAI',
+    live:'https://sarathchandra26.github.io/AeroMindAI/frontend/index.html',
+    svg:`<svg viewBox="0 0 340 160" xmlns="http://www.w3.org/2000/svg"><rect width="340" height="160" fill="#060a14"/><rect width="340" height="24" fill="#0a1020"/><circle cx="14" cy="12" r="4" fill="#f43f5e" opacity=".8"/><circle cx="26" cy="12" r="4" fill="#f59e0b" opacity=".8"/><circle cx="38" cy="12" r="4" fill="#10b981" opacity=".8"/><text x="50" y="16" font-family="monospace" font-size="9" fill="#1e3a5f">AeroMind AI — Aviation Analytics</text><text x="10" y="42" font-family="monospace" font-size="7" fill="#4e5568">ROUTE INTELLIGENCE DASHBOARD</text><rect x="10" y="50" width="90" height="50" rx="4" fill="#0a1a2e" stroke="#1f70c1" stroke-width=".5"/><text x="55" y="65" font-family="monospace" font-size="6" fill="#67e8f9" text-anchor="middle">85K+ Airports</text><text x="55" y="77" font-family="monospace" font-size="10" fill="#1f70c1" text-anchor="middle" font-weight="bold">✈</text><text x="55" y="92" font-family="monospace" font-size="6" fill="#4e6080" text-anchor="middle">67K+ Routes</text><rect x="110" y="50" width="90" height="50" rx="4" fill="#0a1a2e" stroke="#10b981" stroke-width=".5"/><text x="155" y="65" font-family="monospace" font-size="6" fill="#6ee7b7" text-anchor="middle">Revenue Forecast</text><polyline points="118,88 130,76 142,80 154,68 166,72 178,60 190,64" fill="none" stroke="#10b981" stroke-width="1.5"/><rect x="210" y="50" width="120" height="50" rx="4" fill="#0a1a2e" stroke="#f59e0b" stroke-width=".5"/><text x="270" y="65" font-family="monospace" font-size="6" fill="#fcd34d" text-anchor="middle">Profitability Analysis</text><rect x="218" y="82" width="14" height="10" rx="1" fill="#10b981"/><rect x="236" y="74" width="14" height="18" rx="1" fill="#1f70c1"/><rect x="254" y="70" width="14" height="22" rx="1" fill="#10b981"/><rect x="272" y="78" width="14" height="14" rx="1" fill="#f59e0b"/><rect x="290" y="66" width="14" height="26" rx="1" fill="#10b981"/><rect x="308" y="72" width="12" height="20" rx="1" fill="#1f70c1"/><rect x="10" y="108" width="320" height="36" rx="4" fill="rgba(31,112,193,.04)" stroke="rgba(31,112,193,.12)" stroke-width=".5"/><text x="22" y="122" font-family="monospace" font-size="6" fill="#67e8f9">✓ ETL Pipelines · Data Warehousing · Forecasting</text><text x="22" y="134" font-family="monospace" font-size="6" fill="#10b981">✓ Network Planning · Revenue &amp; Retail Intelligence</text></svg>`
+  },
+  {
+    id:24, cat:'analytics', repo:'Customer360',
+    name:'Customer360 — Churn & RFM Platform',
+    desc:'End-to-end customer intelligence platform featuring RFM-based segmentation, Customer Lifetime Value (CLV) modeling, churn risk prediction, Python ETL pipelines, SQLite, and executive KPI dashboards.',
+    stack:['Python','Pandas','NumPy','SQLite','ETL Pipelines','HTML/CSS/JS'],
+    gh:'https://github.com/SarathChandra26/Customer360',
+    live:'https://sarathchandra26.github.io/Customer360/frontend/index.html',
+    svg:`<svg viewBox="0 0 340 160" xmlns="http://www.w3.org/2000/svg"><rect width="340" height="160" fill="#060a0a"/><rect width="340" height="24" fill="#0a1414"/><circle cx="14" cy="12" r="4" fill="#f43f5e" opacity=".8"/><circle cx="26" cy="12" r="4" fill="#f59e0b" opacity=".8"/><circle cx="38" cy="12" r="4" fill="#10b981" opacity=".8"/><text x="50" y="16" font-family="monospace" font-size="9" fill="#064d4d">Customer360 — Analytics</text><text x="10" y="42" font-family="monospace" font-size="7" fill="#4e5568">CUSTOMER INTELLIGENCE PLATFORM</text><circle cx="55" cy="80" r="26" fill="none" stroke="#06b6d4" stroke-width="1" stroke-opacity=".3"/><circle cx="55" cy="80" r="26" fill="none" stroke="#10b981" stroke-width="3" stroke-dasharray="56 108" stroke-dashoffset="-20"/><circle cx="55" cy="80" r="26" fill="none" stroke="#f59e0b" stroke-width="3" stroke-dasharray="33 131" stroke-dashoffset="-76"/><circle cx="55" cy="80" r="26" fill="none" stroke="#7c3aed" stroke-width="3" stroke-dasharray="19 145" stroke-dashoffset="-109"/><text x="55" y="84" font-family="monospace" font-size="6" fill="#06b6d4" text-anchor="middle">RFM</text><rect x="100" y="40" width="230" height="20" rx="3" fill="rgba(6,182,212,.05)" stroke="rgba(6,182,212,.15)" stroke-width=".5"/><text x="108" y="54" font-family="monospace" font-size="6" fill="#67e8f9">CLV High  ████████████████  68%</text><rect x="100" y="66" width="230" height="20" rx="3" fill="rgba(16,185,129,.05)" stroke="rgba(16,185,129,.15)" stroke-width=".5"/><text x="108" y="80" font-family="monospace" font-size="6" fill="#6ee7b7">Churn Risk  ██████░░░░░░░░  23%</text><rect x="100" y="92" width="230" height="20" rx="3" fill="rgba(245,158,11,.05)" stroke="rgba(245,158,11,.15)" stroke-width=".5"/><text x="108" y="106" font-family="monospace" font-size="6" fill="#fcd34d">Retention  █████████████░  54%</text><rect x="10" y="120" width="320" height="28" rx="4" fill="rgba(6,182,212,.04)" stroke="rgba(6,182,212,.12)" stroke-width=".5"/><text x="22" y="132" font-family="monospace" font-size="6" fill="#67e8f9">✓ RFM Segmentation · CLV Modelling · Churn Prediction</text><text x="22" y="142" font-family="monospace" font-size="6" fill="#10b981">✓ ETL Pipelines · Retail Transaction Analytics</text></svg>`
+  },
+  {
+    id:25, cat:'analytics', repo:'JobPulse-AI',
+    name:'JobPulse AI — Career Intelligence',
+    desc:'Full-stack data engineering & analytics platform analyzing 1.3M+ LinkedIn job postings and 49K+ Stack Overflow Developer Survey responses for hiring demand, salary benchmarks, and role-based career roadmaps. (★ 1 on GitHub)',
+    stack:['Python','SQL','SQLite','ETL Pipelines','HTML/CSS/JS','BI Dashboards'],
+    gh:'https://github.com/SarathChandra26/JobPulse-AI',
+    live:'https://sarathchandra26.github.io/JobPulse-AI/frontend/index.html',
+    svg:`<svg viewBox="0 0 340 160" xmlns="http://www.w3.org/2000/svg"><rect width="340" height="160" fill="#06060a"/><rect width="340" height="24" fill="#0c0c18"/><circle cx="14" cy="12" r="4" fill="#f43f5e" opacity=".8"/><circle cx="26" cy="12" r="4" fill="#f59e0b" opacity=".8"/><circle cx="38" cy="12" r="4" fill="#10b981" opacity=".8"/><text x="50" y="16" font-family="monospace" font-size="9" fill="#a78bfa">JobPulse AI — 1.3M+ Jobs</text><text x="10" y="42" font-family="monospace" font-size="7" fill="#4e5568">JOB MARKET ANALYTICS DASHBOARD</text><rect x="10" y="50" width="100" height="90" rx="4" fill="#0c0c18" stroke="#7c3aed" stroke-width=".5"/><text x="60" y="66" font-family="monospace" font-size="6" fill="#a78bfa" text-anchor="middle">Top Skills</text><text x="20" y="80" font-family="monospace" font-size="5.5" fill="#7c3aed">Python  ████████  84%</text><text x="20" y="90" font-family="monospace" font-size="5.5" fill="#7c3aed">SQL     ███████   72%</text><text x="20" y="100" font-family="monospace" font-size="5.5" fill="#7c3aed">React   █████     58%</text><text x="20" y="110" font-family="monospace" font-size="5.5" fill="#7c3aed">Docker  ████      49%</text><text x="20" y="120" font-family="monospace" font-size="5.5" fill="#7c3aed">AWS     ███       41%</text><text x="20" y="130" font-family="monospace" font-size="5.5" fill="#7c3aed">Power BI ███      38%</text><rect x="120" y="50" width="210" height="44" rx="4" fill="#0c0c18" stroke="#f59e0b" stroke-width=".5"/><text x="225" y="66" font-family="monospace" font-size="6" fill="#fcd34d" text-anchor="middle">Salary &amp; Demand Intelligence</text><polyline points="130,84 152,76 174,80 196,70 218,72 240,62 262,65 284,58 306,60 320,55" fill="none" stroke="#f59e0b" stroke-width="1.5"/><rect x="120" y="100" width="100" height="40" rx="4" fill="#0c0c18" stroke="#10b981" stroke-width=".5"/><text x="170" y="116" font-family="monospace" font-size="6" fill="#6ee7b7" text-anchor="middle">Datasets</text><text x="170" y="130" font-family="monospace" font-size="8" fill="#10b981" text-anchor="middle" font-weight="bold">1.3M+ Jobs</text><rect x="226" y="100" width="104" height="40" rx="4" fill="#0c0c18" stroke="#06b6d4" stroke-width=".5"/><text x="278" y="116" font-family="monospace" font-size="6" fill="#67e8f9" text-anchor="middle">SO Survey</text><text x="278" y="130" font-family="monospace" font-size="7.5" fill="#06b6d4" text-anchor="middle" font-weight="bold">49K+ Devs</text></svg>`
+  },
+  {
+    id:26, cat:'analytics', repo:'Data-Analytics-Automation-System',
+    name:'Data Analytics Automation System',
+    desc:'Flask-based analytics automation web platform orchestrating an automated ETL pipeline: CSV upload & schema validation, data cleaning, transformations, SQLite persistence, interactive Plotly dashboards, and Excel/PDF report generation.',
+    stack:['Python','Flask','Pandas','Plotly','SQLite','Bootstrap 5','Excel / PDF Reports'],
+    gh:'https://github.com/SarathChandra26/Data-Analytics-Automation-System',
+    svg: termSvg('#fbbf24','app.py — Automated ETL & BI','FLASK AUTOMATED ANALYTICS & REPORTING',[
+      {t:'CSV Upload → Validation → Cleaning → Transform',c:'#fcd34d'},
+      {t:'Database: SQLite Archiving + Pipeline Audit Logs',c:'#67e8f9'},
+      {t:'Charts: Interactive Plotly Analytics Dashboard',c:'#c4b5fd'},
+      {t:'Export: Automated Excel (.xlsx) & PDF Reports',c:'#6ee7b7'}
+    ],'✓ End-to-End Automated Business Intelligence Pipeline')
+  },
+  {
+    id:27, cat:'analytics', repo:'Telecom_Churn_Case_Study',
+    name:'Telecom Customer Churn ML Case Study',
+    desc:'End-to-end data science case study analyzing telecom customer retention factors using Python, Pandas, Seaborn, Missingno, StandardScaler, GridSearchCV hyperparameter tuning, Logistic Regression, Decision Tree, and Random Forest.',
+    stack:['Python','Pandas','Scikit-learn','Seaborn','Matplotlib','GridSearchCV','Jupyter'],
+    gh:'https://github.com/SarathChandra26/Telecom_Churn_Case_Study',
+    svg: termSvg('#06b6d4','Telecom_Churn_Case_Study.ipynb','ML CHURN CLASSIFICATION & EDA',[
+      {t:'EDA: Missingno · Seaborn Correlation · Scaling',c:'#67e8f9'},
+      {t:'Models: Logistic Regression · Decision Tree',c:'#fcd34d'},
+      {t:'Ensemble: Random Forest + GridSearchCV Tuning',c:'#c4b5fd'},
+      {t:'Output: Retention Drivers & Precision/Recall Metrics',c:'#6ee7b7'}
+    ],'✓ Scikit-learn Predictive Modeling Case Study')
+  },
+
+  // ═══ 6. AI AGENTS & N8N AUTOMATION ═══
+  {
+    id:28, cat:'ai', repo:'AI-Automation-for-HR-Service-System-with-WhatsApp',
+    name:'WhatsApp HR Service AI Automation',
+    desc:'Enterprise n8n HR assistant workflow connecting WhatsApp (text, audio, image, GPS), OpenAI GPT-4o, Supabase Vector Store, Gmail, Google Calendar, and Google Sheets to automate leave requests, GPS attendance, policy FAQs, complaints, and shortlisting.',
+    stack:['n8n','WhatsApp API','OpenAI GPT-4o','Supabase Vector','Google Workspace'],
+    gh:'https://github.com/SarathChandra26/AI-Automation-for-HR-Service-System-with-WhatsApp',
+    svg: ghImg('https://raw.githubusercontent.com/SarathChandra26/AI-Automation-for-HR-Service-System-with-WhatsApp/main/Screenshot%202025-11-12%20105415.png','WhatsApp HR Service AI Workflow',termSvg('#f43f5e','hr_whatsapp_agent.n8n','MULTI-AGENT WHATSAPP HR AUTOMATION',[{t:'WhatsApp Trigger → Switch → GPT-4o Router',c:'#fda4af'},{t:'Leave · GPS Attendance · FAQ · Shortlisting',c:'#6ee7b7'}],'✓ Supabase RAG + Google Calendar/Sheets'),false)
+  },
+  {
+    id:29, cat:'ai', repo:'PR-Ai-Agent',
+    name:'PR & Sponsorship Outreach AI Agent',
+    desc:'Automated PR sponsorship agent built in n8n integrating MetoAI, Telegram Bot Switch routing, Hunter.io email discovery, Google Sheets CRM logging, and automated personalized sponsor outreach campaigns.',
+    stack:['n8n','Telegram Bot','Hunter.io','MetoAI','Google Sheets'],
+    gh:'https://github.com/SarathChandra26/PR-Ai-Agent',
+    svg: termSvg('#f43f5e','PR_Ai_Agent.n8n','SPONSORSHIP & PR OUTREACH WORKFLOW',[
+      {t:'Telegram Bot Trigger → Switch Node (PR / AI)',c:'#fda4af'},
+      {t:'Extract Company Info → Hunter.io Email Finder',c:'#fcd34d'},
+      {t:'Log Leads → Google Sheets CRM Pipeline',c:'#6ee7b7'},
+      {t:'Auto-Dispatch Personalized Sponsor Emails',c:'#67e8f9'}
+    ],'✓ Built for Tech Event Sponsorship Automation')
+  },
+  {
+    id:30, cat:'ai', repo:'Categorize-Email-Notifier-AI-Agent',
+    name:'Categorize Email Notifier AI Agent',
+    desc:'Automated n8n email triage workflow fetching incoming messages, classifying them via AI (Important, Promotion, Sponsor, Spam), filtering high-priority threads, sending instant Slack alerts, and logging metadata to Google Sheets.',
+    stack:['n8n','AI Classification','Slack API','Google Sheets','Email APIs'],
+    gh:'https://github.com/SarathChandra26/Categorize-Email-Notifier-AI-Agent',
+    svg: ghImg('https://raw.githubusercontent.com/SarathChandra26/Categorize-Email-Notifier-AI-Agent/main/Screenshot%202025-11-12%20123019.png','Categorize Email Notifier AI Agent',termSvg('#f59e0b','email_notifier.n8n','AI EMAIL TRIAGE & SLACK ALERTS',[{t:'Inbox → AI Category Filter → Slack Alert + Sheets',c:'#fcd34d'}],'✓ Real-Time Priority Inbox Routing'),false)
+  },
+  {
+    id:31, cat:'ai', repo:'Email-Automation-AI-Agent-',
+    name:'Email Automation AI Agent',
+    desc:'Open-source n8n AI Email Automation Agent (★ 2 on GitHub) supporting IMAP, Gmail, and Outlook to automatically categorize, filter, and draft/send responses while integrating with Slack and Google Sheets.',
+    stack:['n8n','Gmail API','IMAP','Outlook','Slack API','Google Sheets'],
+    gh:'https://github.com/SarathChandra26/Email-Automation-AI-Agent-',
+    svg:`<img src="https://drive.google.com/thumbnail?id=1ywcrLuDIKh8i5aI4qQ_W5ivrstuU6upO&sz=w600" alt="Email Automation AI Agent" style="width:100%;height:160px;object-fit:cover;display:block;" loading="lazy" onerror="this.style.background='#0a0a1e'">`
+  },
+  {
+    id:32, cat:'ai', repo:'Cloud-Drive-Document-Management-AI-Agent',
+    name:'Cloud Drive Document Management Agent',
+    desc:'Intelligent n8n cloud file automation integrating OneDrive, AI classification, Google Sheets activity tracking, and real-time Slack notifications for scalable cloud document organization.',
+    stack:['n8n','OneDrive','Google Sheets','Slack API','REST APIs'],
     gh:'https://github.com/SarathChandra26/Cloud-Drive-Document-Management-AI-Agent',
-    svg:`<svg viewBox="0 0 340 160" xmlns="http://www.w3.org/2000/svg"><rect width="340" height="160" fill="#0a0800"/><rect width="340" height="24" fill="#140f00"/><circle cx="14" cy="12" r="4" fill="#f43f5e" opacity=".8"/><circle cx="26" cy="12" r="4" fill="#f59e0b" opacity=".8"/><circle cx="38" cy="12" r="4" fill="#10b981" opacity=".8"/><text x="50" y="16" font-family="monospace" font-size="9" fill="#5c4200">cloud_doc_agent.n8n</text><ellipse cx="100" cy="70" rx="60" ry="30" fill="none" stroke="#f59e0b" stroke-width="1" stroke-opacity=".3"/><text x="100" y="65" font-family="monospace" font-size="8" fill="#fcd34d" text-anchor="middle">☁</text><text x="100" y="80" font-family="monospace" font-size="6" fill="#f59e0b" text-anchor="middle">Cloud Storage</text><line x1="160" y1="70" x2="188" y2="70" stroke="#f59e0b" stroke-width="1" stroke-dasharray="3,2"/><polygon points="186,67 193,70 186,73" fill="#f59e0b"/><rect x="193" y="56" width="60" height="28" rx="5" fill="#1e3a5f" stroke="#06b6d4" stroke-width="1"/><text x="223" y="69" font-family="monospace" font-size="6" fill="#67e8f9" text-anchor="middle">🤖 AI</text><text x="223" y="78" font-family="monospace" font-size="5.5" fill="#06b6d4" text-anchor="middle">Classify</text><line x1="253" y1="70" x2="278" y2="70" stroke="#10b981" stroke-width="1" stroke-dasharray="3,2"/><polygon points="276,67 283,70 276,73" fill="#10b981"/><rect x="283" y="56" width="48" height="28" rx="5" fill="#14291a" stroke="#10b981" stroke-width="1"/><text x="307" y="69" font-family="monospace" font-size="6" fill="#6ee7b7" text-anchor="middle">📁 Sort</text><text x="307" y="78" font-family="monospace" font-size="5.5" fill="#10b981" text-anchor="middle">&amp; Log</text><rect x="10" y="110" width="320" height="36" rx="5" fill="rgba(245,158,11,.04)" stroke="rgba(245,158,11,.12)" stroke-width=".5"/><text x="22" y="124" font-family="monospace" font-size="6" fill="#f59e0b">✓ Files classified &amp; routed automatically via AI agent</text><text x="22" y="136" font-family="monospace" font-size="6" fill="#10b981">✓ Google APIs · n8n · REST · Cloud Storage integrated</text></svg>`
+    svg: ghImg('https://raw.githubusercontent.com/SarathChandra26/Cloud-Drive-Document-Management-AI-Agent/main/Screenshot%202025-11-12%20120912.png','Cloud Drive Document Management AI Agent',`<svg viewBox="0 0 340 160" xmlns="http://www.w3.org/2000/svg"><rect width="340" height="160" fill="#0a0800"/><text x="20" y="80" font-family="monospace" font-size="8" fill="#f59e0b">Cloud Drive AI Agent (n8n)</text></svg>`,false)
   },
-  // SYSTEMS
   {
-    id:12, cat:'systems',
-    name:'Fleet Management System',
-    desc:'OOP-based fleet management system in C++. Manages vehicle registration, driver assignments, maintenance scheduling, trip logging, and fleet analytics using core C++ principles.',
+    id:33, cat:'ai', repo:'AI_Document_Management-Ai-Agent-',
+    name:'AI Document Management Agent',
+    desc:'Scalable n8n document sorting workflow (★ 2 on GitHub) connecting OneDrive, Google Sheets, and Slack with batch processing to prevent API rate limits while automatically organizing files and notifying teams.',
+    stack:['n8n','OneDrive','Google Sheets','Slack API','Batch Processing'],
+    gh:'https://github.com/SarathChandra26/AI_Document_Management-Ai-Agent-',
+    svg:`<svg viewBox="0 0 340 160" xmlns="http://www.w3.org/2000/svg"><rect width="340" height="160" fill="#0f0a00"/><rect width="340" height="24" fill="#1a1000"/><circle cx="14" cy="12" r="4" fill="#f43f5e" opacity=".8"/><circle cx="26" cy="12" r="4" fill="#f59e0b" opacity=".8"/><circle cx="38" cy="12" r="4" fill="#10b981" opacity=".8"/><text x="50" y="16" font-family="monospace" font-size="9" fill="#5c4200">doc_agent.n8n</text><rect x="10" y="60" width="58" height="28" rx="5" fill="#78350f" stroke="#f59e0b" stroke-width="1"/><text x="39" y="73" font-family="monospace" font-size="6" fill="#fcd34d" text-anchor="middle">📁 OneDrive</text><text x="39" y="82" font-family="monospace" font-size="5.5" fill="#f59e0b" text-anchor="middle">Trigger</text><line x1="68" y1="74" x2="94" y2="74" stroke="#f59e0b" stroke-width="1" stroke-dasharray="3,2"/><polygon points="92,71 99,74 92,77" fill="#f59e0b"/><rect x="99" y="60" width="58" height="28" rx="5" fill="#1e3a5f" stroke="#06b6d4" stroke-width="1"/><text x="128" y="73" font-family="monospace" font-size="6" fill="#67e8f9" text-anchor="middle">🤖 AI Sort</text><text x="128" y="82" font-family="monospace" font-size="5.5" fill="#06b6d4" text-anchor="middle">Classify</text><line x1="157" y1="74" x2="183" y2="74" stroke="#06b6d4" stroke-width="1" stroke-dasharray="3,2"/><polygon points="181,71 188,74 181,77" fill="#06b6d4"/><rect x="188" y="60" width="58" height="28" rx="5" fill="#14291a" stroke="#10b981" stroke-width="1"/><text x="217" y="73" font-family="monospace" font-size="6" fill="#6ee7b7" text-anchor="middle">📊 Sheets</text><text x="217" y="82" font-family="monospace" font-size="5.5" fill="#10b981" text-anchor="middle">Log</text><line x1="246" y1="74" x2="272" y2="74" stroke="#10b981" stroke-width="1" stroke-dasharray="3,2"/><polygon points="270,71 277,74 270,77" fill="#10b981"/><rect x="277" y="60" width="52" height="28" rx="5" fill="#2d1b4e" stroke="#a78bfa" stroke-width="1"/><text x="303" y="73" font-family="monospace" font-size="6" fill="#c4b5fd" text-anchor="middle">🔔 Slack</text><text x="303" y="82" font-family="monospace" font-size="5.5" fill="#a78bfa" text-anchor="middle">Notify</text><rect x="10" y="104" width="320" height="42" rx="5" fill="rgba(245,158,11,.04)" stroke="rgba(245,158,11,.12)" stroke-width=".5"/><text x="22" y="118" font-family="monospace" font-size="6" fill="#f59e0b">✓ Batch Rate-Limit Safe Cloud File Sorting</text><text x="22" y="130" font-family="monospace" font-size="6" fill="#10b981">✓ OneDrive → AI Classify → Google Sheets + Slack</text><text x="22" y="142" font-family="monospace" font-size="6" fill="#8b7eb0">⭐ 2 stars on GitHub</text></svg>`
+  },
+
+  // ═══ 7. FRONTEND & 3D WEB ═══
+  {
+    id:34, cat:'frontend', repo:'3d-portfolio',
+    name:'3D Interactive Developer Portfolio',
+    desc:'Interactive 3D developer portfolio built with React 19, Three.js, React Three Fiber + Drei, GSAP animations, Tailwind CSS v4, Framer Motion, React Hook Form + Zod validation, and EmailJS deployed on Vercel.',
+    stack:['React 19','Three.js / R3F','GSAP','Tailwind CSS v4','Framer Motion','Vite','Zod','Vercel'],
+    gh:'https://github.com/SarathChandra26/3d-portfolio',
+    live:'https://3d-portfolio-three-gules.vercel.app',
+    svg:`<img src="https://drive.google.com/thumbnail?id=16vCNDjGnPOg76IikCIB5JiiZvRisr5Tl&sz=w600" alt="3D Interactive Portfolio" style="width:100%;height:160px;object-fit:cover;display:block;" loading="lazy" onerror="this.style.background='#0a0a1e'">`
+  },
+  {
+    id:35, cat:'frontend', repo:'Scribe-Chronicle-Web-Page',
+    name:'Scribe Chronicle — Editorial Web Page',
+    desc:'Clean, responsive editorial and blog publishing landing page featuring category filters, article cards, feature showcase, and multi-section layout crafted with semantic HTML5, CSS3, and vanilla JavaScript.',
+    stack:['HTML5','CSS3','JavaScript','Responsive UI'],
+    gh:'https://github.com/SarathChandra26/Scribe-Chronicle-Web-Page',
+    svg: termSvg('#10b981','casestudy.html / casestudy.css','SCRIBE CHRONICLE — EDITORIAL WEB UI',[
+      {t:'<nav> Home · Categories · Features · About · Contact',c:'#6ee7b7'},
+      {t:'Hero Banner + Topic Cards + Responsive Grid',c:'#67e8f9'},
+      {t:'Interactive Vanilla JS Filtering & Styling',c:'#fcd34d'},
+      {t:'Zero-Dependency Semantic HTML5 / CSS3 Build',c:'#c4b5fd'}
+    ],'✓ Clean Responsive Editorial Layout')
+  },
+
+  // ═══ 8. SYSTEMS / C++ ═══
+  {
+    id:36, cat:'systems', repo:'Fleet-Management-System',
+    name:'Fleet Management System (C++)',
+    desc:'Object-oriented Fleet Management System built in C++ managing vehicle registration, driver assignments, maintenance scheduling, trip logging, and persistent fleet records using STL and File I/O.',
     stack:['C++','OOP','STL','File I/O','Data Structures'],
     gh:'https://github.com/SarathChandra26/Fleet-Management-System',
     svg:`<svg viewBox="0 0 340 160" xmlns="http://www.w3.org/2000/svg"><rect width="340" height="160" fill="#0c0618"/><rect width="340" height="24" fill="#150926"/><circle cx="14" cy="12" r="4" fill="#f43f5e" opacity=".8"/><circle cx="26" cy="12" r="4" fill="#f59e0b" opacity=".8"/><circle cx="38" cy="12" r="4" fill="#10b981" opacity=".8"/><text x="50" y="16" font-family="monospace" font-size="9" fill="#4a2060">fleet_manager.cpp</text><text x="10" y="40" font-family="monospace" font-size="6.5" fill="#4e4568">// Fleet Management System — C++</text><text x="10" y="52" font-family="monospace" font-size="6.5" fill="#c084fc">class Vehicle {</text><text x="18" y="64" font-family="monospace" font-size="6.5" fill="#5e5578">  string id, type, status;</text><text x="18" y="76" font-family="monospace" font-size="6.5" fill="#5e5578">  Driver* assignedDriver;</text><text x="18" y="88" font-family="monospace" font-size="6.5" fill="#06b6d4">  void scheduleService();</text><text x="10" y="100" font-family="monospace" font-size="6.5" fill="#c084fc">};</text><rect x="195" y="32" width="140" height="110" rx="5" fill="#150926" stroke="#c084fc" stroke-width=".5" stroke-opacity=".4"/><text x="265" y="50" font-family="monospace" font-size="6" fill="#4e4568" text-anchor="middle">FLEET STATUS</text><text x="205" y="64" font-family="monospace" font-size="6" fill="#10b981">🚛 V-001  Active</text><text x="205" y="76" font-family="monospace" font-size="6" fill="#10b981">🚛 V-002  On Trip</text><text x="205" y="88" font-family="monospace" font-size="6" fill="#f59e0b">🚛 V-003  Service</text><text x="205" y="100" font-family="monospace" font-size="6" fill="#10b981">🚛 V-004  Active</text><text x="205" y="116" font-family="monospace" font-size="5.5" fill="#4e4568">OOP · STL · File I/O</text><text x="205" y="128" font-family="monospace" font-size="5.5" fill="#c084fc">C++ · Data Structures</text></svg>`
-  },
-  // FRONTEND
-  {
-    id:13, cat:'frontend',
-    name:'3D Interactive Portfolio Website',
-    desc:'Personal 3D portfolio with Three.js visualizations, component-based React architecture, Firebase Hosting with automated CI/CD builds, and performance optimization for recruiter-facing viewing.',
-    stack:['React','Three.js','Vite','Firebase Hosting','CSS3'],
-    gh:'https://d-portfolio-12672637-588b9.web.app/',
-    live:'https://d-portfolio-12672637-588b9.web.app/',
-    svg:`<img src="https://drive.google.com/thumbnail?id=16vCNDjGnPOg76IikCIB5JiiZvRisr5Tl&sz=w600" alt="3D Interactive Portfolio" style="width:100%;height:160px;object-fit:cover;display:block;" loading="lazy" onerror="this.style.background='#0a0a1e'">`
   },
 ];
 
 const LOGOS = [
   {n:'Python',i:'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg'},
-  {n:'FastAPI',i:'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg'},
-  {n:'PostgreSQL',i:'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg'},
-  {n:'Power BI',i:'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuredevops/azuredevops-original.svg'},
-  {n:'Redis',i:'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg'},
-  {n:'Docker',i:'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg'},
-  {n:'OpenCV',i:'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opencv/opencv-original.svg'},
+  {n:'PyTorch',i:'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg'},
   {n:'TensorFlow',i:'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg'},
+  {n:'OpenCV',i:'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opencv/opencv-original.svg'},
+  {n:'Scikit-learn',i:'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg'},
+  {n:'FastAPI',i:'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg'},
+  {n:'Flask',i:'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original.svg',inv:true},
+  {n:'C#',i:'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg'},
+  {n:'.NET Core',i:'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg'},
+  {n:'TypeScript',i:'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg'},
+  {n:'Node.js',i:'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg'},
+  {n:'Socket.IO',i:'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/socketio/socketio-original.svg',inv:true},
   {n:'React',i:'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg'},
+  {n:'Three.js',i:'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/threejs/threejs-original.svg',inv:true},
+  {n:'Tailwind',i:'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg'},
+  {n:'Kotlin',i:'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg'},
+  {n:'Android',i:'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/android/android-original.svg'},
+  {n:'Compose',i:'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jetpackcompose/jetpackcompose-original.svg'},
+  {n:'PostgreSQL',i:'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg'},
+  {n:'SQL Server',i:'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg'},
+  {n:'MongoDB',i:'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg'},
+  {n:'Redis',i:'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg'},
+  {n:'SQLite',i:'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg'},
+  {n:'Streamlit',i:'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/streamlit/streamlit-original.svg'},
+  {n:'Plotly',i:'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/plotly/plotly-original.svg'},
+  {n:'Docker',i:'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg'},
+  {n:'Prometheus',i:'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/prometheus/prometheus-original.svg'},
+  {n:'Electron',i:'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/electron/electron-original.svg'},
   {n:'C++',i:'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg'},
   {n:'Java',i:'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg'},
-  {n:'Linux',i:'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg'},
-  {n:'Git',i:'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg'},
-  {n:'Firebase',i:'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg'},
-  {n:'Prometheus',i:'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/prometheus/prometheus-original.svg'},
-  {n:'SQLite',i:'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg'},
   {n:'Vite',i:'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg'},
-  {n:'Three.js',i:'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/threejs/threejs-original.svg'},
-  {n:'GitHub',i:'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg'},
+  {n:'Firebase',i:'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg'},
+  {n:'Linux',i:'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg'},
+  {n:'GitHub',i:'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg',inv:true},
 ];
 
 const RINGS = [
   {l:'Python',p:92,c:'#f59e0b'},
-  {l:'SQL/DB',p:85,c:'#06b6d4'},
-  {l:'Power BI',p:82,c:'#00a4ef'},
-  {l:'FastAPI',p:80,c:'#7c3aed'},
-  {l:'OpenCV',p:78,c:'#10b981'},
-  {l:'n8n/AI',p:75,c:'#f43f5e'},
+  {l:'AI / RAG / LLM',p:88,c:'#38bdf8'},
+  {l:'Backend APIs',p:86,c:'#7c3aed'},
+  {l:'SQL / DBs',p:85,c:'#06b6d4'},
+  {l:'OpenCV / DL',p:84,c:'#10b981'},
+  {l:'Power BI / BI',p:82,c:'#00a4ef'},
+  {l:'n8n / Agents',p:80,c:'#f43f5e'},
+  {l:'Kotlin / 3D Web',p:76,c:'#a78bfa'},
 ];
 
 const ROLES = [
-  'Data Analytics Engineer',
+  'AI / LLM & RAG Engineer',
   'Full-Stack Developer',
-  'AI Automation Engineer',
-  'OpenCV / CV Builder',
-  'Business Intelligence Dev',
+  'Computer Vision & DL Builder',
+  'Backend Systems Dev (.NET / FastAPI)',
+  'Data Analytics Engineer',
+  'Android AI App Developer',
   'n8n AI Agent Creator',
-  'Backend Systems Dev',
-  'React 3D Frontend Dev',
+  'React 3D & WebGL Dev',
 ];
 
 /* LOADER */
@@ -970,9 +1335,11 @@ const cur=document.getElementById('cur'),curR=document.getElementById('curR');
 let mx=0,my=0,rx=0,ry=0;
 document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;cur.style.left=mx+'px';cur.style.top=my+'px';});
 (function aR(){rx+=(mx-rx)*.1;ry+=(my-ry)*.1;curR.style.left=rx+'px';curR.style.top=ry+'px';requestAnimationFrame(aR);})();
-document.querySelectorAll('a,button,.pc,.cc,.sk,.tag,.tlo,.ast,.ir,.ti,.cl,.pfb,.spec,.ec').forEach(el=>{
-  el.addEventListener('mouseenter',()=>document.body.classList.add('cg'));
-  el.addEventListener('mouseleave',()=>document.body.classList.remove('cg'));
+document.addEventListener('mouseover',e=>{
+  if(e.target.closest('a,button,.pc,.cc,.sk,.tag,.tlo,.ast,.ir,.ti,.cl,.pfb,.spec,.ec,.pgrph'))document.body.classList.add('cg');
+});
+document.addEventListener('mouseout',e=>{
+  if(e.target.closest('a,button,.pc,.cc,.sk,.tag,.tlo,.ast,.ir,.ti,.cl,.pfb,.spec,.ec,.pgrph'))document.body.classList.remove('cg');
 });
 
 /* CANVAS PARTICLES */
@@ -1005,7 +1372,7 @@ document.querySelectorAll('a,button,.pc,.cc,.sk,.tag,.tlo,.ast,.ir,.ti,.cl,.pfb,
 /* MARQUEE */
 (()=>{
   const t=document.getElementById('mqt');
-  const html=LOGOS.map(l=>`<div class="tlo"><img src="${l.i}" alt="${l.n}" loading="lazy" onerror="this.style.display='none'"/><span>${l.n}</span></div>`).join('');
+  const html=LOGOS.map(l=>`<div class="tlo${l.inv?' tlo-inv':''}"><img src="${l.i}" alt="${l.n}" loading="lazy" onerror="this.style.display='none'"/><span>${l.n}</span></div>`).join('');
   t.innerHTML=html+html;
 })();
 
@@ -1021,37 +1388,69 @@ document.querySelectorAll('a,button,.pc,.cc,.sk,.tag,.tlo,.ast,.ir,.ti,.cl,.pfb,
   });
 })();
 
-/* PROJECTS */
+/* PROJECTS (ROLE-SORTED & GROUPED) */
 (()=>{
-  const grid=document.getElementById('pg');
+  const container=document.getElementById('pg');
   const tot=document.getElementById('ptot');
-  const catCls={analytics:'cb-da',backend:'cb-be',cv:'cb-ml',ai:'cb-au',frontend:'cb-fe',systems:'cb-sy'};
-  const catLbl={analytics:'Data Analytics',backend:'Backend',cv:'OpenCV / CV',ai:'AI Agent',frontend:'Frontend',systems:'Systems / C++'};
   tot.textContent='('+PROJECTS.length+')';
-  PROJECTS.forEach((p,idx)=>{
-    const stacks=p.stack.map(s=>`<span class="st">${s}</span>`).join('');
-    const liveBtn=p.live?`<a href="${p.live}" target="_blank" class="pla" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>`:'';
-    grid.innerHTML+=`<div class="pc rv" data-c="${p.cat}">
-      <div class="pthumb">${p.svg}</div>
-      <div class="pcb">
-        <div class="pcnum">${String(idx+1).padStart(2,'0')}</div>
-        <div class="pctop">
-          <span class="catb ${catCls[p.cat]||''}">${catLbl[p.cat]||p.cat}</span>
-          <div class="pls"><a href="${p.gh}" target="_blank" class="pla" title="GitHub"><i class="fab fa-github"></i></a>${liveBtn}</div>
-        </div>
-        <div class="pn">${p.name}</div>
-        <div class="pd">${p.desc}</div>
-        <div class="pst">${stacks}</div>
-        <a href="${p.gh}" target="_blank" class="ghlink"><i class="fab fa-github"></i>github.com/SarathChandra26</a>
-      </div></div>`;
+
+  // Update per-role counts on filter pills
+  document.querySelectorAll('#pfbar .pfb[data-c]').forEach(btn=>{
+    const c=btn.dataset.c;
+    if(c==='all') return;
+    const cnt=PROJECTS.filter(p=>p.cat===c).length;
+    btn.innerHTML=`${btn.textContent} <span style="opacity:.65;margin-left:4px;">(${cnt})</span>`;
   });
+
+  let cardIdx=0;
+  let outHtml='';
+  ROLE_GROUPS.forEach((grp,gIdx)=>{
+    const items=PROJECTS.filter(p=>p.cat===grp.id);
+    if(!items.length) return;
+    const cards=items.map(p=>{
+      cardIdx++;
+      const stacks=p.stack.map(s=>`<span class="st">${s}</span>`).join('');
+      const liveBtn=p.live?`<a href="${p.live}" target="_blank" class="pla" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>`:'';
+      return `<div class="pc rv" data-c="${p.cat}">
+        <div class="pthumb">${p.svg}</div>
+        <div class="pcb">
+          <div class="pcnum">${String(cardIdx).padStart(2,'0')}</div>
+          <div class="pctop">
+            <span class="catb ${grp.cls}">${grp.badge}</span>
+            <div class="pls"><a href="${p.gh}" target="_blank" class="pla" title="GitHub Repository"><i class="fab fa-github"></i></a>${liveBtn}</div>
+          </div>
+          <div class="pn">${p.name}</div>
+          <div class="pd">${p.desc}</div>
+          <div class="pst">${stacks}</div>
+          <a href="${p.gh}" target="_blank" class="ghlink"><i class="fab fa-github"></i>SarathChandra26/${p.repo}</a>
+        </div>
+      </div>`;
+    }).join('');
+    outHtml+=`<div class="pgrp" data-g="${grp.id}">
+      <div class="pgrph rv">
+        <div class="pgrph-l">
+          <div class="pgrpi"><i class="fas ${grp.icon}"></i></div>
+          <div>
+            <div class="pgrpt">${String(gIdx+1).padStart(2,'0')} · ${grp.title}</div>
+            <div class="pgrps">${grp.sub}</div>
+          </div>
+        </div>
+        <span class="pgrpc">${items.length} ${items.length===1?'Repo':'Repos'}</span>
+      </div>
+      <div class="pg">${cards}</div>
+    </div>`;
+  });
+  container.innerHTML=outHtml;
+
   document.querySelectorAll('.pfb').forEach(btn=>{
     btn.addEventListener('click',()=>{
       document.querySelectorAll('.pfb').forEach(b=>b.classList.remove('on'));
       btn.classList.add('on');
       const cat=btn.dataset.c;
-      document.querySelectorAll('.pc').forEach(c=>{
-        c.classList.toggle('hid',cat!=='all'&&c.dataset.c!==cat);
+      document.querySelectorAll('.pgrp').forEach(g=>{
+        const show=(cat==='all'||g.dataset.g===cat);
+        g.classList.toggle('hid',!show);
+        if(show){g.querySelectorAll('.rv').forEach(el=>el.classList.add('up'));}
       });
     });
   });
